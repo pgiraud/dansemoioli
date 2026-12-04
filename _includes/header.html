@@ -1,0 +1,37 @@
+<header class="entete" id="entete">
+  <div class="entete__inner">
+    <a class="entete__logo" href="{{ '/' | relative_url }}">
+      <img src="{{ '/images/logo-moioli.png' | relative_url }}" alt="École de danse Moioli" width="290" height="329">
+    </a>
+    <button class="entete__burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span></span><span></span><span></span><span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="entete__nav" id="menu-principal" aria-label="Menu principal">
+      {% for item in site.data.menu %}
+      {% assign actif = false %}
+      {% if item.lien == "/" %}{% if page.url == "/" %}{% assign actif = true %}{% endif %}{% else %}{% if page.url contains item.lien %}{% assign actif = true %}{% endif %}{% endif %}
+      {% if item.sous_menu == "danses" %}
+      {% if page.danse or page.url contains "/cours-prives/" %}{% assign actif = true %}{% endif %}
+      <div class="deroulant">
+        <button class="nav-lien deroulant__bouton{% if actif %} is-actif{% endif %}" type="button" aria-expanded="false" aria-controls="sous-menu-cours">{{ item.titre }} <span class="deroulant__fleche" aria-hidden="true"></span></button>
+        <div class="deroulant__panneau" id="sous-menu-cours">
+          <ul class="deroulant__danses">
+            {% for d in site.data.danses %}
+            {% assign lien_danse = '/cours/' | append: d.slug | append: '/' %}
+            <li><a class="deroulant__lien{% if page.danse == d.slug %} is-actif{% endif %}" href="{{ lien_danse | relative_url }}"{% if page.danse == d.slug %} aria-current="page"{% endif %}><img src="{{ d.image_page | relative_url }}" alt="" width="36" height="36">{{ d.nom }}</a></li>
+            {% endfor %}
+          </ul>
+          <a class="deroulant__lien deroulant__lien--particuliers{% if page.url contains '/cours-prives/' %} is-actif{% endif %}" href="{{ '/cours-prives/' | relative_url }}">Cours particuliers et prestations <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      {% else %}
+      <a class="nav-lien{% if actif %} is-actif{% endif %}" href="{{ item.lien | relative_url }}"{% if actif %} aria-current="page"{% endif %}>{{ item.titre }}</a>
+      {% endif %}
+      {% endfor %}
+      <div class="entete__reseaux">
+        <a class="pastille" href="{{ site.reseaux.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icone.html nom="facebook" %}</a>
+        <a class="pastille" href="{{ site.reseaux.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{% include icone.html nom="instagram" %}</a>
+      </div>
+    </nav>
+  </div>
+</header>

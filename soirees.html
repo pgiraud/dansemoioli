@@ -1,0 +1,74 @@
+---
+layout: page
+title: Les soirées
+titre: Les soirées pratique
+surtitre: On se retrouve sur la piste
+chapeau: "Pas de vrais progrès sans pratique régulière ! Venez danser, lâcher prise et retrouver les amis qui partagent votre plaisir."
+description: "Soirées dansantes à l'école Moioli : Vendredi Party tous les vendredis à 21h et milongas de tango argentin. Agenda des soirées."
+---
+{% assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," %}
+{% assign jours = "lundi,mardi,mercredi,jeudi,vendredi,samedi,dimanche" | split: "," %}
+<section class="section section--creme section--serree">
+  <div class="conteneur deux-soirees">
+    <article class="carte-soiree" data-reveal>
+      <div class="carte-soiree__rond" aria-hidden="true"></div>
+      <span class="badge">Tous les vendredis · 21h</span>
+      <h2>Vendredi Party</h2>
+      <p>Pour concrétiser le fruit de votre travail, des soirées de mise en pratique avec animations, ciblées selon vos acquis. Un excellent moyen de progresser, mais aussi de lâcher prise et de retrouver les amis qui partagent le plaisir de danser.</p>
+      <p class="carte-soiree__prix"><strong>7&nbsp;€</strong> <span>boissons softs en libre-service incluses</span></p>
+    </article>
+    <article class="carte-soiree carte-soiree--vert" data-reveal style="--i:1">
+      <div class="carte-soiree__rond" aria-hidden="true"></div>
+      <span class="badge">21h → minuit</span>
+      <h2>Milongas</h2>
+      <p>L'univers fascinant du tango argentin, de la valse et de la milonga. En début de tanda, on se retrouve sur la piste, on s'enlace, puis, une fois que la musique est passée des oreilles au cœur… le premier pas&nbsp;!</p>
+      <p class="carte-soiree__prix"><strong>9&nbsp;€</strong> <span>avec un cocktail sans alcool fait maison</span></p>
+      <a class="lien-fleche lien-fleche--clair" href="{{ '/cours/tango/milonga/' | relative_url }}">Qu'est-ce qu'une milonga&nbsp;? →</a>
+    </article>
+  </div>
+  <p class="citation-soirees" data-reveal>Les cours vous apportent la technique&nbsp;; les soirées, l'aisance, la confiance en soi et le plaisir de partager un moment d'exception.</p>
+</section>
+
+<!-- AGENDA -->
+<section class="section section--blanc" id="agenda">
+  <div class="conteneur agenda">
+    <header class="entete-section" data-reveal>
+      <span class="surtitre">De 21h à minuit</span>
+      <h2>L'agenda des soirées</h2>
+    </header>
+    <ol class="agenda__liste" data-agenda>
+      {% for s in site.data.soirees %}
+      {% assign d = s.date | date: "%u" | minus: 1 %}{% assign m = s.date | date: "%-m" | minus: 1 %}
+      <li class="date-soiree{% if s.evenement %} date-soiree--evenement{% endif %}" data-date="{{ s.date | date: '%Y-%m-%d' }}">
+        <div class="date-soiree__jour">
+          <span class="date-soiree__nomjour">{{ jours[d] }}</span>
+          <span class="date-soiree__num">{{ s.date | date: "%-d" }}</span>
+          <span class="date-soiree__mois">{{ mois[m] }}</span>
+        </div>
+        <div class="date-soiree__contenu">
+          {% if s.evenement %}
+          <p class="date-soiree__evenement">{{ s.evenement }}</p>
+          {% else %}
+          <ul>
+            {% for x in s.soirees %}
+            <li><span class="date-soiree__theme">{% if x.theme contains "Milong" %}<span class="pt pt--tango"></span>{% elsif x.theme contains "West" %}<span class="pt pt--wcs"></span>{% elsif x.theme contains "Salsa" %}<span class="pt pt--latino"></span>{% elsif x.theme contains "wing" %}<span class="pt pt--swing"></span>{% else %}<span class="pt pt--rock"></span>{% endif %}{{ x.theme }}</span> <span class="date-soiree__salle">Salle {{ x.salle }}</span></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="agenda__vide" hidden>Le prochain agenda des soirées arrive très bientôt. Suivez-nous sur <a href="{{ site.reseaux.facebook }}" target="_blank" rel="noopener">Facebook</a> ou <a href="{{ site.reseaux.instagram }}" target="_blank" rel="noopener">Instagram</a> pour ne rien manquer.</p>
+    <div class="agenda__pied">
+      <a class="bouton bouton--vert" href="{{ '/pdf/SE.pdf' | relative_url }}" target="_blank" rel="noopener">Télécharger l'agenda (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--creme">
+  <div class="conteneur lieux" data-reveal>
+    <div class="lieu"><span class="lieu__num">1</span><div><h3>Salles Compay et Elvis · Annexe</h3><p>401 rue des Champagnes, 73290 La Motte-Servolex</p></div></div>
+    <div class="lieu"><span class="lieu__num">2</span><div><h3>Salle Pugliese · Studio 201</h3><p>201 rue Charles Cabaud, 73290 La Motte-Servolex</p></div></div>
+  </div>
+</section>

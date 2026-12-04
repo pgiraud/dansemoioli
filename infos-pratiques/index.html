@@ -1,0 +1,132 @@
+---
+layout: page
+title: Infos pratiques
+titre: Venir à l'école
+surtitre: Infos pratiques
+chapeau: "Deux bâtiments à deux pas l'un de l'autre, à La Motte-Servolex, à 5 minutes de Chambéry."
+description: "Plan d'accès, adresses, stationnement, dates de fermeture et documents de l'école de danse Moioli à La Motte-Servolex."
+---
+{% assign f = site.data.fermetures %}
+<section class="section section--creme section--serree">
+  <div class="conteneur acces">
+    <div class="acces__adresses">
+      <article class="adresse" data-reveal>
+        <span class="adresse__etoile" aria-hidden="true">★</span>
+        <div>
+          <h2>L'École · Studio 201</h2>
+          <p>201 rue Charles Cabaud<br>73290 La Motte-Servolex</p>
+          <p class="adresse__salles">Salle Pugliese</p>
+          <a class="lien-fleche" href="https://www.google.com/maps/search/?api=1&amp;query=201+rue+Charles+Cabaud+73290+La+Motte-Servolex" target="_blank" rel="noopener">Itinéraire →</a>
+        </div>
+      </article>
+      <article class="adresse" data-reveal style="--i:1">
+        <span class="adresse__etoile" aria-hidden="true">★</span>
+        <div>
+          <h2>L'Annexe</h2>
+          <p>401 rue des Champagnes<br>73290 La Motte-Servolex</p>
+          <p class="adresse__salles">Salles Compay et Elvis</p>
+          <a class="lien-fleche" href="https://www.google.com/maps/search/?api=1&amp;query=401+rue+des+Champagnes+73290+La+Motte-Servolex" target="_blank" rel="noopener">Itinéraire →</a>
+        </div>
+      </article>
+    </div>
+    <figure class="plan" data-reveal style="--i:2">
+      <div class="plan__carte">
+        <img src="{{ '/images/photos/plan-acces-moioli.jpg' | relative_url }}" alt="Plan du quartier : l'École, rue Charles Cabaud, près du rond-point Bonzaï ; l'Annexe, rue des Champagnes, à quelques minutes à pied" width="1269" height="984" loading="lazy">
+        <a class="repere" style="left:46.1%; top:55.3%" href="https://www.google.com/maps/search/?api=1&amp;query=201+rue+Charles+Cabaud+73290+La+Motte-Servolex" target="_blank" rel="noopener">
+          <span class="repere__rond"><img src="{{ '/images/logo-silhouette.png' | relative_url }}" alt="" width="222" height="220"></span>
+          <span class="repere__nom">L'École <small>Studio 201</small></span>
+        </a>
+        <a class="repere" style="left:70.9%; top:75.9%" href="https://www.google.com/maps/search/?api=1&amp;query=401+rue+des+Champagnes+73290+La+Motte-Servolex" target="_blank" rel="noopener">
+          <span class="repere__rond"><img src="{{ '/images/logo-silhouette.png' | relative_url }}" alt="" width="222" height="220"></span>
+          <span class="repere__nom">L'Annexe</span>
+        </a>
+      </div>
+      <figcaption><a href="https://www.google.com/maps/d/viewer?mid=1_z8lcyG2kjjCRe1Xqz0n7q_L2TDsUFE" target="_blank" rel="noopener">Ouvrir la carte interactive →</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--blanc">
+  <div class="conteneur trajets">
+    <header class="entete-section" data-reveal><h2>Comment venir&nbsp;?</h2></header>
+    <div class="grille-trajets">
+      <article class="trajet" data-reveal>
+        <h3>Par la VRU</h3>
+        <p class="trajet__sous">Depuis Chambéry ou Aix-les-Bains</p>
+        <ol>
+          <li>Prendre la sortie n°14 La Motte-Servolex.</li>
+          <li>Passer devant les hôtels Formule 1 et Campanile.</li>
+          <li>Au 1er rond-point, aller tout droit.</li>
+          <li>Au 2e rond-point, prendre à gauche direction Chambéry-Cognin.</li>
+          <li>Puis prendre la 1re route à gauche.</li>
+        </ol>
+      </article>
+      <article class="trajet" data-reveal style="--i:1">
+        <h3>Par la nationale</h3>
+        <p class="trajet__sous">Depuis Bissy ou Cognin</p>
+        <ol>
+          <li>Après le panneau d'entrée d'agglomération La Motte-Servolex, prendre la 2e route à droite.</li>
+        </ol>
+      </article>
+      <article class="trajet" data-reveal style="--i:2">
+        <h3>En bus</h3>
+        <p class="trajet__sous">Transports en commun</p>
+        <ol>
+          <li>Ligne C, arrêt <strong>Pingon</strong>.</li>
+        </ol>
+      </article>
+    </div>
+    <div class="parking" data-reveal>
+      <h3>Pour se garer</h3>
+      <ul>
+        <li><strong>À l'École (rue Charles Cabaud)</strong> : merci de ne pas bloquer l'accès au chemin parallèle au parking de l'école, ni celui de nos voisins.</li>
+        <li><strong>À l'Annexe (rue des Champagnes)</strong> : il est interdit de stationner sur le parking du bâtiment FedEx.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--creme" id="fermetures">
+  <div class="conteneur calendrier">
+    <header class="entete-section" data-reveal>
+      <span class="surtitre">Saison {{ f.saison }}</span>
+      <h2>Dates de fermeture</h2>
+    </header>
+    <div class="calendrier__grille">
+      <div class="carte-simple" data-reveal>
+        <h3>L'école est fermée</h3>
+        <ul class="liste-dates">
+          {% for x in f.fermetures %}<li><strong>{{ x.nom }}</strong><span>{{ x.quand }}</span></li>{% endfor %}
+        </ul>
+        <p class="calendrier__note">Cours maintenus : {{ f.maintenus | join: " et " }}.</p>
+      </div>
+      <div class="carte-simple" data-reveal style="--i:1">
+        <h3>Fin de saison</h3>
+        <ul class="liste-dates">
+          {% for x in f.reperes %}<li><strong>{{ x.nom }}</strong><span>{{ x.quand }}</span></li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--vert">
+  <div class="conteneur docs-contact">
+    <div data-reveal>
+      <h2>Documents utiles</h2>
+      <ul class="docs">
+        <li><a href="{{ '/pdf/reglement_interieur.pdf' | relative_url }}" target="_blank" rel="noopener">Règlement intérieur <small>PDF</small></a></li>
+        <li><a href="{{ '/pdf/agenda-des-cours.pdf' | relative_url }}" target="_blank" rel="noopener">Agenda {{ f.saison }} <small>PDF</small></a></li>
+        <li><a href="{{ site.inscription }}" target="_blank" rel="noopener">Formulaire d'inscription <small>en ligne</small></a></li>
+      </ul>
+    </div>
+    <div data-reveal style="--i:1">
+      <h2>Nous contacter</h2>
+      <ul class="docs">
+        {% for tel in site.contact.telephones %}<li><a href="tel:{{ tel | remove: ' ' }}">{{ tel }}</a></li>{% endfor %}
+        <li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+      </ul>
+      <p class="docs-contact__note">Pour toute question personnelle, nous sommes disponibles de 10h à 12h et de 14h à 17h, ou pendant les soirées.</p>
+    </div>
+  </div>
+</section>

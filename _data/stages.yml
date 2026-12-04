@@ -1,0 +1,50 @@
+# Les stages de la saison, du plus proche au plus lointain.
+# date : premier jour (AAAA-MM-JJ) · fin : dernier jour si le stage dure plusieurs jours
+# inscription : lien du formulaire (laisser vide tant que l'inscription n'est pas ouverte)
+# page : lien de la page détaillée du stage (facultatif), par ex. /stages/sabado-latino/
+# image : visuel en haut de la carte (facultatif), par ex. un morceau de l'affiche
+# programme : lien d'un PDF (facultatif), par ex. /pdf/stages/sabado-latino.pdf
+# Les stages passés disparaissent automatiquement de la page.
+- nom: Sabado Latino
+  id: sabado-latino
+  date: 2027-02-06
+  quand: Samedi 6 février 2027
+  danses: [Salsa, Bachata, Kizomba, Cha cha cubano, Rueda]
+  texte: "L'évènement latino qui ensoleille votre samedi ! Stages de 11h à 19h, atelier rueda et soirée."
+  page: /stages/sabado-latino/
+  image: /images/stages/sabado-latino-vignette.jpg
+  inscription: https://docs.google.com/forms/d/e/1FAIpQLSeM7F37AbrRO0kG8quonj06MPzM49Dn3s1rnhVPj8-KsK_ljQ/viewform
+  programme: ""
+- nom: West Ur Day
+  id: west-ur-day
+  date: 2027-03-06
+  quand: Samedi 6 mars 2027
+  danses: [West Coast Swing]
+  texte: "Une journée entière dédiée au West Coast Swing."
+  inscription: ""
+  programme: ""
+- nom: Swing Break
+  id: swing-break
+  date: 2027-04-03
+  quand: Samedi 3 avril 2027
+  danses: [Rock'n'roll, Lindy hop, Balboa, St Louis shag, Jazz roots]
+  texte: "Le meilleur du swing, en couple et en solo."
+  inscription: ""
+  programme: ""
+- nom: Stage Découverte
+  id: decouverte
+  date: 2027-06-21
+  fin: 2027-06-25
+  quand: Du lundi 21 au vendredi 25 juin 2027
+  danses: [Rock, Salsa / Bachata, Lindy hop / Balboa, West Coast Swing, Tango argentin, Kizomba, Blues]
+  texte: "Une semaine pour tout essayer et trouver la danse qui vous ressemble."
+  inscription: ""
+  programme: ""
+- nom: Stage Intensif
+  id: intensif
+  date: 2027-11-27
+  quand: Samedi 27 novembre 2027
+  danses: [Rock, Salsa, Bachata, West Coast Swing, Lindy hop]
+  texte: "Spécial débutants… mais pas que !"
+  inscription: ""
+  programme: ""

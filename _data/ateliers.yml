@@ -1,0 +1,22 @@
+# Les ateliers thématiques (le vendredi de 20h à 21h, à l'Annexe).
+# dates : toutes les séances (AAAA-MM-JJ) · inscription : lien du formulaire
+# Un atelier disparaît de la page une fois sa dernière séance passée.
+- nom: Cha-cha-cha
+  format: En couple
+  dates: [2026-10-09, 2026-10-16, 2026-10-23]
+  prix: "30 € par personne (les 3 cours)"
+  texte: "Découvrez ce rythme cubain plein d'énergie et de sensualité, en seulement 3 cours ! Initiez-vous à cette danse incontournable pour vos soirées dansantes."
+  inscription: https://forms.gle/dH6jrcDuT321xfTT6
+- nom: Slow Balboa
+  format: En couple
+  dates: [2026-11-13, 2026-11-20, 2026-11-27]
+  prix: "30 € par personne (les 3 cours)"
+  texte: "Une danse élégante et intimiste : une connexion tout en douceur avec votre partenaire, sur des musiques jazzy, lentes et enveloppantes. En 3 cours, posez les bases de ce style unique, à mi-chemin entre le lindy hop et le tango : posture, connexion, musicalité."
+  video: https://www.youtube.com/watch?v=4OWmLVFW1KE&list=PLEvJbXh-RdCCDM0E0alNOU2_vJc6MaTiC&index=2
+  inscription: https://forms.gle/onSDsnRN52yNFvWV9
+- nom: Line Dance
+  format: En solo
+  dates: [2026-12-04, 2026-12-11, 2026-12-18]
+  prix: "30 € par personne (les 3 cours)"
+  texte: "Un moment rythmé, fun et sans prise de tête : des chorégraphies en ligne sur des musiques entraînantes, où tout le monde danse en même temps, sans partenaire ! En 3 cours, enchaînez vos premières chorégraphies dans une ambiance conviviale et énergique."
+  inscription: https://forms.gle/i2PhmVm8zpCYAV786

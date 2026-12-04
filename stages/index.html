@@ -1,0 +1,107 @@
+---
+layout: page
+title: Stages et ateliers
+titre: Passez à la vitesse supérieure
+surtitre: Stages et ateliers
+chapeau: "Une journée pour plonger dans un style, ou quelques vendredis pour découvrir une nouvelle danse : de quoi progresser vite et repartir avec de nouvelles idées."
+description: "Stages de danse (Sabado Latino, West Ur Day, Swing Break, stage Découverte, stage Intensif) et ateliers thématiques du vendredi à l'école de danse Moioli."
+---
+{% assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," %}
+{% assign mois_courts = "janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc." | split: "," %}
+<nav class="sommaire" aria-label="Sur cette page">
+  <a href="#stages">Les stages</a>
+  <a href="#ateliers">Les ateliers du vendredi</a>
+</nav>
+
+<!-- STAGES -->
+<section class="section section--creme section--serree" id="stages">
+  <div class="conteneur">
+    <header class="entete-section" data-reveal>
+      <span class="surtitre">Saison 2026-2027</span>
+      <h2>Les stages</h2>
+    </header>
+    <div class="grille-stages" data-a-venir>
+      {% for s in site.data.stages %}
+      {% assign m = s.date | date: "%-m" | minus: 1 %}
+      <article class="carte-stage" id="{{ s.id }}" data-fin="{{ s.fin | default: s.date | date: '%Y-%m-%d' }}" data-reveal style="--i:{{ forloop.index0 }}">
+        {% if s.image %}
+        <a class="carte-stage__visuel" href="{{ s.page | default: s.inscription | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ s.image | relative_url }}" alt="" loading="lazy" width="800" height="384"></a>
+        {% else %}
+        <div class="carte-stage__rond" aria-hidden="true"></div>
+        {% endif %}
+        <div class="carte-stage__date{% if s.image %} carte-stage__date--sur-image{% endif %}">
+          <span class="carte-stage__num">{{ s.date | date: "%-d" }}</span>
+          <span class="carte-stage__mois">{{ mois[m] }} {{ s.date | date: "%Y" }}</span>
+        </div>
+        <h3>{{ s.nom }}</h3>
+        <p class="carte-stage__quand">{{ s.quand }}</p>
+        <p class="carte-stage__texte">{{ s.texte }}</p>
+        <ul class="carte-stage__danses">
+          {% for d in s.danses %}<li>{{ d }}</li>{% endfor %}
+        </ul>
+        <div class="carte-stage__pied">
+          {% if s.page %}
+            <a class="bouton bouton--vert" href="{{ s.page | relative_url }}">Planning et tarifs</a>
+            {% if s.inscription != "" %}<a class="bouton" href="{{ s.inscription }}" target="_blank" rel="noopener">S'inscrire</a>{% endif %}
+          {% elsif s.inscription != "" or s.programme != "" %}
+            {% if s.programme != "" %}<a class="bouton bouton--contour" href="{{ s.programme | relative_url }}" target="_blank" rel="noopener">Programme et tarifs</a>{% endif %}
+            {% if s.inscription != "" %}<a class="bouton" href="{{ s.inscription }}" target="_blank" rel="noopener">S'inscrire</a>{% endif %}
+          {% else %}
+            <span class="carte-stage__bientot">Programme et inscription à venir</span>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="vide-message" hidden>Les prochains stages seront bientôt annoncés. Suivez-nous sur <a href="{{ site.reseaux.facebook }}" target="_blank" rel="noopener">Facebook</a> ou <a href="{{ site.reseaux.instagram }}" target="_blank" rel="noopener">Instagram</a> pour ne rien manquer.</p>
+  </div>
+</section>
+
+<!-- ATELIERS -->
+<section class="section section--vert ateliers" id="ateliers">
+  <svg class="valeurs__courbes" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path d="M-40,300 C300,180 520,360 820,240 C1080,140 1300,300 1500,180" fill="none" stroke="rgba(246,194,28,.35)" stroke-width="2" stroke-dasharray="4 10"/></svg>
+  <div class="conteneur">
+    <div class="ateliers__intro" data-reveal>
+      <div>
+        <span class="surtitre surtitre--clair">Format court</span>
+        <h2>Les ateliers du vendredi</h2>
+        <p>Envie de travailler votre style, de gagner en confiance ou simplement assoiffé de nouveautés&nbsp;? L'école vous propose des ateliers de 2 à 4 cours, sur des thèmes très variés, en couple ou en solo. Parce qu'on n'en a jamais assez… de danser&nbsp;!</p>
+      </div>
+      <dl class="ateliers__infos">
+        <div><dt>Quand</dt><dd>Le vendredi, de 20h à 21h</dd></div>
+        <div><dt>Où</dt><dd>À l'Annexe, 401 rue des Champagnes</dd></div>
+        <div><dt>Comment</dt><dd>Sur inscription</dd></div>
+      </dl>
+    </div>
+    <div class="grille-ateliers" data-a-venir>
+      {% for a in site.data.ateliers %}
+      {% assign derniere = a.dates | last %}
+      <article class="carte-atelier" data-fin="{{ derniere | date: '%Y-%m-%d' }}" data-reveal style="--i:{{ forloop.index0 }}">
+        <span class="carte-atelier__format">{{ a.format }}</span>
+        <h3>{{ a.nom }}</h3>
+        <ul class="carte-atelier__dates" aria-label="Séances">
+          {% for d in a.dates %}{% assign m = d | date: "%-m" | minus: 1 %}<li><strong>{{ d | date: "%-d" }}</strong> {{ mois_courts[m] }}</li>{% endfor %}
+        </ul>
+        <p class="carte-atelier__texte">{{ a.texte }}</p>
+        <p class="carte-atelier__prix">{{ a.prix }}</p>
+        <div class="carte-atelier__pied">
+          <a class="bouton" href="{{ a.inscription }}" target="_blank" rel="noopener">S'inscrire</a>
+          {% if a.video %}<a class="lien-fleche lien-fleche--clair" href="{{ a.video }}" target="_blank" rel="noopener">Voir en vidéo →</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="vide-message vide-message--clair" hidden>Les prochains ateliers seront bientôt annoncés. Suivez-nous sur <a href="{{ site.reseaux.facebook }}" target="_blank" rel="noopener">Facebook</a> ou <a href="{{ site.reseaux.instagram }}" target="_blank" rel="noopener">Instagram</a>.</p>
+  </div>
+</section>
+
+<section class="appel">
+  <svg class="appel__boucle" viewBox="0 0 500 500" aria-hidden="true"><path d="M250,60 C400,60 460,220 400,340 C340,460 140,470 90,340 C50,240 100,90 250,80" fill="none" stroke="#0d5b58" stroke-width="2.5" stroke-dasharray="3 10"/></svg>
+  <div class="conteneur appel__contenu" data-reveal>
+    <h2>Une question sur un stage&nbsp;?</h2>
+    <p>Appelez-nous au <a href="tel:0479256069">04 79 25 60 69</a> ou écrivez-nous à <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>.</p>
+    <div class="appel__actions">
+      <a class="bouton bouton--vert bouton--grand" href="{{ '/#disciplines' | relative_url }}">Voir les cours réguliers</a>
+    </div>
+  </div>
+</section>

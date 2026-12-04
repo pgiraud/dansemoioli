@@ -1,0 +1,44 @@
+<footer class="pied">
+  <svg class="pied__courbe" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-40,120 C280,20 560,180 900,90 C1160,25 1320,150 1520,80" fill="none" stroke="rgba(246,194,28,.35)" stroke-width="2" stroke-dasharray="4 10"/></svg>
+  <div class="pied__grille">
+    <div>
+      <img class="pied__logo" src="{{ '/images/logo-moioli.png' | relative_url }}" alt="École de danse Moioli" width="290" height="329">
+      <p class="pied__intro">Apprenez les danses de couple dans une ambiance familiale, à La Motte-Servolex, près de Chambéry. Depuis 1988.</p>
+      <div class="pied__reseaux">
+        <a class="pastille pastille--sombre" href="{{ site.reseaux.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">{% include icone.html nom="facebook" %}</a>
+        <a class="pastille pastille--sombre" href="{{ site.reseaux.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{% include icone.html nom="instagram" %}</a>
+        <a class="pastille pastille--sombre" href="{{ site.reseaux.youtube }}" target="_blank" rel="noopener" aria-label="YouTube">{% include icone.html nom="youtube" %}</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="pied__titre">Pratique</h2>
+      <ul class="pied__liens">
+        <li><a href="{{ '/infos-pratiques/' | relative_url }}">Plan d'accès</a></li>
+        <li><a href="{{ '/pdf/reglement_interieur.pdf' | relative_url }}">Règlement intérieur</a></li>
+        <li><a href="{{ '/infos-pratiques/#fermetures' | relative_url }}">Dates de fermeture</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="pied__titre">Divers</h2>
+      <ul class="pied__liens">
+        <li><a href="{{ site.reseaux.youtube }}" target="_blank" rel="noopener">Playlists</a></li>
+        <li><a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="pied__titre">Contact</h2>
+      <address class="pied__contact">
+        <strong>{{ site.contact.nom }}</strong>
+        <span class="pied__adresse"><em>L'École · Studio 201</em>201 rue Charles Cabaud</span>
+        <span class="pied__adresse"><em>L'Annexe</em>401 rue des Champagnes</span>
+        <span class="pied__adresse">73290 La Motte-Servolex</span>
+        {% for tel in site.contact.telephones %}<a href="tel:{{ tel | remove: ' ' }}">{{ tel }}</a><br>{% endfor %}
+        <a class="pied__email" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+      </address>
+    </div>
+  </div>
+  <div class="pied__bas">
+    <span>© {{ site.time | date: "%Y" }} École de danse Moioli · La Motte-Servolex, Savoie</span>
+    <span>Osez faire le premier pas…</span>
+  </div>
+</footer>

@@ -1,0 +1,41 @@
+# Agenda des soirées (de 21h à minuit).
+# date : AAAA-MM-JJ · salles : Compay, Elvis, Pugliese ou « toutes » pour un événement qui occupe tout l'école.
+# Les dates passées disparaissent automatiquement de la page.
+- date: 2026-09-18
+  soirees: [{salle: Compay, theme: West Coast Swing}, {salle: Elvis, theme: Rock'n'roll}]
+- date: 2026-09-25
+  soirees: [{salle: Compay, theme: Rock & toutes danses}, {salle: Elvis, theme: Salsa · Bachata · Kizomba}]
+- date: 2026-09-26
+  soirees: [{salle: Pugliese, theme: Milonga}]
+- date: 2026-10-02
+  soirees: [{salle: Compay, theme: Salsa · Bachata · Kizomba}, {salle: Elvis, theme: Rock'n'swing}]
+- date: 2026-10-09
+  soirees: [{salle: Compay, theme: Rock & toutes danses}, {salle: Elvis, theme: West Coast Swing}]
+- date: 2026-10-16
+  soirees: [{salle: Compay, theme: Swing & rock}, {salle: Elvis, theme: Milonguita}]
+- date: 2026-10-23
+  evenement: "Halloween : West Coast Swing et Salsa · Bachata · Kizomba"
+- date: 2026-10-24
+  soirees: [{salle: Pugliese, theme: Milonga}]
+- date: 2026-11-06
+  soirees: [{salle: Compay, theme: Salsa · Bachata · Kizomba}, {salle: Elvis, theme: Milonguita}]
+- date: 2026-11-07
+  soirees: [{salle: Compay et Elvis, theme: West Coast Swing}]
+- date: 2026-11-13
+  soirees: [{salle: Compay, theme: Rock & toutes danses}, {salle: Elvis, theme: Salsa · Bachata · Kizomba}]
+- date: 2026-11-20
+  soirees: [{salle: Compay, theme: West Coast Swing}, {salle: Elvis, theme: Rock'n'roll}]
+- date: 2026-11-21
+  soirees: [{salle: Pugliese, theme: Milonga}]
+- date: 2026-11-27
+  soirees: [{salle: Compay, theme: Swing & rock}, {salle: Elvis, theme: West Coast Swing}]
+- date: 2026-11-28
+  evenement: "Stage intensif"
+- date: 2026-12-04
+  soirees: [{salle: Compay, theme: Salsa · Bachata · Kizomba}, {salle: Elvis, theme: Rock'n'swing}]
+- date: 2026-12-11
+  soirees: [{salle: Compay, theme: West Coast Swing}, {salle: Elvis, theme: Rock'n'roll}, {salle: Pugliese, theme: Bal débutant rock et salsa}]
+- date: 2026-12-12
+  soirees: [{salle: Pugliese, theme: Milonga}]
+- date: 2026-12-18
+  evenement: "Christmas Party : rock, toutes danses et Salsa · Bachata · Kizomba"

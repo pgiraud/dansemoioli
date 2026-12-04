@@ -1,0 +1,42 @@
+# Tarifs des cours collectifs, saison 2026-2027.
+# heures : volume de cours par semaine · saison / trimestre : prix du forfait
+saison: "2026-2027"
+collectifs:
+  - heures: "1 h"
+    saison: 318
+    trimestre: 130
+  - heures: "1 h 30"
+    saison: 396
+    trimestre: 160
+  - heures: "2 h"
+    saison: 476
+    trimestre: 190
+  - heures: "2 h 30"
+    saison: 532
+    trimestre: 218
+  - heures: "3 h"
+    saison: 594
+    trimestre: 234
+  - heures: "3 h 30"
+    saison: 636
+    trimestre: 270
+  - heures: "4 h"
+    saison: 680
+    trimestre: 284
+  - heures: "4 h 30 et plus"
+    saison: 704
+    trimestre: 300
+
+particuliers:
+  prix: 50                # 1 heure pour 2 personnes
+  supplement: 15          # par personne supplémentaire et par heure
+  contact_nom: "Sara Manfredi"
+  contact_email: "sara.manfredi91@gmail.com"
+
+reduction: 10             # % de réduction (étudiants, demandeurs d'emploi)
+
+conditions:
+  - "Avant votre inscription, un cours d'essai gratuit vous est proposé, sans engagement."
+  - "Le forfait saison comprend au minimum 30 cours, le forfait trimestre au minimum 10 cours. S'il y en a davantage, vous en êtes les grands bénéficiaires !"
+  - "Les cotisations sont dues en début de chaque période (saison ou trimestre)."
+  - "Aucun remboursement ne sera fait en cas d'absence ou d'arrêt, quelle qu'en soit la cause."

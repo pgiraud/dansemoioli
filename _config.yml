@@ -1,0 +1,30 @@
+# Réglages généraux du site École de danse Moioli
+title: "École de danse Moioli"
+description: "École de danse de couple à La Motte-Servolex, près de Chambéry : rock, salsa, bachata, West Coast Swing, lindy hop, tango argentin, kizomba. Ambiance familiale depuis 1988."
+url: "https://www.dansemoioli.com"
+baseurl: ""
+lang: fr
+
+contact:
+  nom: "École de danse MOIOLI"
+  adresse: "201 rue Charles Cabaud"
+  ville: "73290 La Motte-Servolex"
+  telephones: ["04 79 25 60 69", "06 58 10 15 28"]
+  email: "info@dansemoioli.com"
+
+inscription: "https://forms.gle/tuUGLsBAMkyYr1cM8"   # formulaire d'inscription en ligne
+
+reseaux:
+  facebook: "https://www.facebook.com/pages/Centre-de-danse-Moioli/252512334846812"
+  instagram: "https://www.instagram.com/dansemoioli/"
+  youtube: "https://www.youtube.com/channel/UC8XGA0xVs1H5CJhdAOhGcXg/playlists"
+  flickr: "https://www.flickr.com/photos/dansemoioli/albums/"
+
+permalink: pretty
+markdown: kramdown
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

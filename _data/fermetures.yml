@@ -1,0 +1,23 @@
+# Agenda de la saison 2026-2027 (repris du PDF « Agenda des cours »).
+saison: "2026-2027"
+fermetures:
+  - nom: Toussaint
+    quand: "Du dimanche 25 octobre au dimanche 1er novembre"
+  - nom: Noël
+    quand: "Du dimanche 20 décembre au dimanche 3 janvier"
+  - nom: Hiver
+    quand: "Du dimanche 21 février au dimanche 28 février"
+  - nom: Pâques
+    quand: "Du dimanche 18 avril au dimanche 25 avril"
+  - nom: Ascension
+    quand: "Du jeudi 6 mai au dimanche 9 mai"
+maintenus:
+  - "Mercredi 11 novembre"
+  - "Lundi 17 mai (Pentecôte)"
+reperes:
+  - nom: Fin des cours collectifs
+    quand: "Samedi 19 juin"
+  - nom: Stage Découverte d'été
+    quand: "Du lundi 21 au vendredi 25 juin"
+  - nom: Soirée convivialité
+    quand: "Vendredi 26 juin"

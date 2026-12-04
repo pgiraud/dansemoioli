@@ -1,0 +1,37 @@
+---
+layout: page
+title: Mentions légales
+titre: Mentions légales
+description: "Mentions légales et informations sur les données personnelles du site de l'école de danse Moioli."
+---
+<section class="section section--creme section--serree">
+  <div class="conteneur texte-long">
+    <h2>Éditeur du site</h2>
+    <p>
+      <strong>{{ site.contact.nom }}</strong><br>
+      {{ site.contact.adresse }}, {{ site.contact.ville }}<br>
+      Téléphone : {{ site.contact.telephones | join: " ou " }}<br>
+      E-mail : <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+    </p>
+    <p>L'école est gérée par une <strong>société civile de moyens (SCM)</strong>. Les professeurs exercent leur activité d'enseignement en tant que professionnels libéraux.</p>
+    <p>Responsable de la publication : <strong>Sylvain Moioli</strong>.</p>
+    <p class="a-completer">Dénomination exacte de la SCM, capital social et numéro SIRET : à compléter.</p>
+
+    <h2>Hébergement</h2>
+    <p>Ce site est hébergé par GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+
+    <h2>Propriété intellectuelle</h2>
+    <p>L'ensemble des contenus de ce site (textes, photos, logo, illustrations) est la propriété de l'école de danse Moioli ou de leurs auteurs respectifs. Toute reproduction sans autorisation est interdite.</p>
+
+    <h2>Données personnelles</h2>
+    <p>Ce site ne comporte pas de compte utilisateur et ne dépose pas de cookie de mesure d'audience ou publicitaire.</p>
+    <ul>
+      <li>Les formulaires d'inscription aux cours, stages et ateliers sont hébergés par Google Forms. Les informations que vous y saisissez servent uniquement à gérer votre inscription.</li>
+      <li>Les polices de caractères du site sont chargées depuis Google Fonts, ce qui transmet votre adresse IP à Google.</li>
+    </ul>
+    <p>Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>.</p>
+
+    <h2>Droit à l'image</h2>
+    <p>Des photos et vidéos prises lors des cours, soirées et stages peuvent être publiées sur ce site et sur nos réseaux sociaux. Comme le prévoit le règlement intérieur, chaque adhérent peut s'y opposer sur simple demande écrite.</p>
+  </div>
+</section>

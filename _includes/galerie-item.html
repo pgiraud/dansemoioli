@@ -1,0 +1,12 @@
+{%- comment -%} Un élément de la galerie (photo ou vidéo YouTube). Variable attendue : m {%- endcomment -%}
+{% if m.youtube %}
+<figure class="galerie__item galerie__item--video{% if m.grand %} galerie__item--grand{% endif %}" data-reveal style="--i:{{ rang }}">
+  <button class="video-yt" type="button" data-youtube="{{ m.youtube }}" aria-label="Lire la vidéo : {{ m.legende }}">
+    <img src="https://i.ytimg.com/vi/{{ m.youtube }}/{% if m.grand %}maxresdefault{% else %}hqdefault{% endif %}.jpg" alt="" loading="lazy" width="480" height="360">
+    <span class="video-yt__play" aria-hidden="true"></span>
+  </button>
+  <figcaption>{{ m.legende }}</figcaption>
+</figure>
+{% else %}
+<figure class="galerie__item" data-reveal style="--i:{{ rang }}"><img src="{{ m.image | relative_url }}" alt="{{ m.legende }}" loading="lazy"></figure>
+{% endif %}

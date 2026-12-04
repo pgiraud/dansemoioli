@@ -1,0 +1,67 @@
+---
+layout: page
+title: Tarifs
+titre: Danser sans se ruiner
+surtitre: Saison 2026-2027
+chapeau: Des tarifs simples et abordables. Et toujours un premier cours offert.
+description: "Tarifs 2026-2027 de l'école de danse Moioli : forfaits saison et trimestre pour les cours collectifs, cours particuliers, tarif réduit."
+---
+{% assign t = site.data.tarifs %}
+<section class="section section--creme section--serree">
+  <div class="conteneur tarifs">
+    <div class="carte-tarifs" data-reveal>
+      <div class="carte-tarifs__titre">
+        <span class="pastille-euro" aria-hidden="true">€</span>
+        <h2>Cours collectifs</h2>
+      </div>
+      <p class="carte-tarifs__aide">Le prix dépend du nombre d'heures de cours que vous suivez chaque semaine, toutes danses confondues.</p>
+      <table class="table-tarifs">
+        <thead>
+          <tr><th scope="col">Heures par semaine</th><th scope="col">Forfait saison</th><th scope="col">Forfait trimestre</th></tr>
+        </thead>
+        <tbody>
+          {% for r in t.collectifs %}
+          <tr><th scope="row">{{ r.heures }}</th><td>{{ r.saison }}&nbsp;€</td><td>{{ r.trimestre }}&nbsp;€</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tarifs__cote">
+      <div class="carte-particuliers" data-reveal style="--i:1">
+        <div class="carte-particuliers__rond" aria-hidden="true"></div>
+        <h2>Cours particuliers</h2>
+        <p class="carte-particuliers__sous">Progressez vite, à deux, à votre rythme.</p>
+        <p class="carte-particuliers__prix"><strong>{{ t.particuliers.prix }}&nbsp;€</strong> <span>l'heure, pour 2 personnes</span></p>
+        <p class="carte-particuliers__note">+ {{ t.particuliers.supplement }}&nbsp;€ de l'heure par personne supplémentaire.</p>
+        <p class="carte-particuliers__note">Renseignements et rendez-vous&nbsp;: {{ t.particuliers.contact_nom }}<br><a href="mailto:{{ t.particuliers.contact_email }}">{{ t.particuliers.contact_email }}</a></p>
+      </div>
+      <div class="carte-reduc" data-reveal style="--i:2">
+        <h3>Tarif réduit −{{ t.reduction }}&nbsp;%</h3>
+        <p>Pour les étudiants et les demandeurs d'emploi, sur le forfait choisi, sur présentation d'un justificatif.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--creme section--sans-haut">
+  <div class="conteneur conditions" data-reveal>
+    <h2 class="visually-hidden">Conditions</h2>
+    <ul>
+      {% for c in t.conditions %}
+      <li><span class="coche" aria-hidden="true">✓</span>{{ c }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--creme section--sans-haut">
+  <div class="conteneur essai" data-reveal>
+    <div class="essai__blob" aria-hidden="true"></div>
+    <h2>Prêt à faire le premier pas&nbsp;?</h2>
+    <p>Choisissez votre danse et venez essayer&nbsp;: <strong>le premier cours est offert</strong>.</p>
+    <div class="actions-ligne actions-ligne--centre">
+      <a class="bouton bouton--grand" href="{{ '/#disciplines' | relative_url }}">Voir les cours et horaires</a>
+    </div>
+  </div>
+</section>

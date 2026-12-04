@@ -1,0 +1,13 @@
+- titre: Accueil
+  lien: /
+- titre: Cours
+  lien: /cours/
+  sous_menu: danses   # la liste des danses (_data/danses.yml) + les cours particuliers
+- titre: Soirées
+  lien: /soirees/
+- titre: Stages & ateliers
+  lien: /stages/
+- titre: Tarifs
+  lien: /tarifs/
+- titre: Infos pratiques
+  lien: /infos-pratiques/

@@ -1,0 +1,186 @@
+---
+layout: default
+title: Accueil
+---
+{% assign curl = "M150,40 C240,40 270,150 220,220 C170,290 60,285 45,200 C33,135 70,55 150,50" %}
+
+<!-- À LA UNE -->
+<section class="une" aria-labelledby="titre-une">
+  <div class="conteneur">
+    <h2 id="titre-une" class="une__titre" data-reveal>À la une</h2>
+    <div class="carrousel" data-carrousel data-reveal>
+      <div class="carrousel__piste">
+        {% for actu in site.data.une %}
+        {% if actu.video %}
+        <article class="carrousel__slide carrousel__slide--animation" aria-roledescription="diapositive" aria-label="{{ forloop.index }} sur {{ forloop.length }}">
+          {% if actu.lien %}<a class="carrousel__lien-affiche" href="{{ actu.lien | relative_url }}">{% endif %}
+          <video src="{{ actu.video | relative_url }}" poster="{{ actu.affiche | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ actu.alt }}"></video>
+          <span class="visually-hidden">{{ actu.alt }}</span>
+          {% if actu.lien %}</a>{% endif %}
+        </article>
+        {% else %}
+        <article class="carrousel__slide" aria-roledescription="diapositive" aria-label="{{ forloop.index }} sur {{ forloop.length }}">
+          <div class="carrousel__texte">
+            <svg class="deco-tourne" viewBox="0 0 300 300" aria-hidden="true"><path d="{{ curl }}" fill="none" stroke="rgba(246,194,28,.5)" stroke-width="2" stroke-dasharray="4 9"/></svg>
+            <span class="badge">{{ actu.etiquette }}</span>
+            <h3>{{ actu.titre }}</h3>
+            <p>{{ actu.texte }}</p>
+            <a class="bouton" href="{{ actu.lien | relative_url }}">{{ actu.bouton }}</a>
+          </div>
+          <div class="carrousel__image">
+            <img src="{{ actu.image | relative_url }}" alt="" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+          </div>
+        </article>
+        {% endif %}
+        {% endfor %}
+      </div>
+      <button class="carrousel__fleche carrousel__fleche--prec" type="button" aria-label="Actualité précédente">‹</button>
+      <button class="carrousel__fleche carrousel__fleche--suiv" type="button" aria-label="Actualité suivante">›</button>
+      <div class="carrousel__points"></div>
+    </div>
+  </div>
+</section>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__blob hero__blob--1" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="hero__blob hero__blob--2" data-parallax="-0.12" aria-hidden="true"></div>
+  <svg class="hero__boucle" viewBox="0 0 600 600" aria-hidden="true"><path d="M300,80 C460,80 520,240 460,360 C400,480 200,520 130,400 C70,300 140,140 300,120" fill="none" stroke="#f6c21c" stroke-width="2.4" stroke-dasharray="6 12" opacity=".55"/></svg>
+  <div class="conteneur hero__grille">
+    <div>
+      <span class="surtitre-pilule">Chambéry · La Motte-Servolex · depuis 1988</span>
+      <h1 class="hero__titre">Osez faire<br>le premier <span class="souligne">pas…<svg viewBox="0 0 220 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4,18 C60,4 160,4 216,16" fill="none" stroke="#f6c21c" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+      <p class="hero__accroche">L'endroit idéal pour apprendre les danses de couple, dans une ambiance <strong>familiale et chaleureuse</strong>.</p>
+      <dl class="chiffres">
+        <div><dt>{{ site.data.danses | size }}</dt><dd>styles de danse</dd></div>
+        <div><dt>35+</dt><dd>ans de passion</dd></div>
+        <div><dt>1</dt><dd>famille de danseurs</dd></div>
+      </dl>
+    </div>
+    <div class="hero__visuel">
+      <div class="hero__tache" data-parallax="0.08" aria-hidden="true"></div>
+      <div class="hero__pointilles" aria-hidden="true"></div>
+      <div class="hero__photo">
+        <img src="{{ '/images/photos/accueil-moioli.jpg' | relative_url }}" alt="Logo de l'école de danse Moioli sur une photo de soirée dansante">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="vague" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,45 C240,95 480,5 720,35 C960,65 1200,90 1440,40 L1440,90 L0,90 Z" fill="#fbf7ea"/></svg></div>
+
+<!-- BANDEAU DÉFILANT -->
+<div class="defile" aria-hidden="true">
+  <div class="defile__piste">
+    {% for i in (1..2) %}<div class="defile__groupe">{% for d in site.data.danses %}<span>{{ d.nom }}</span><b>✦</b>{% endfor %}</div>{% endfor %}
+  </div>
+</div>
+
+<!-- DISCIPLINES -->
+<section class="section section--creme" id="disciplines">
+  <div class="conteneur">
+    <header class="entete-section" data-reveal>
+      <span class="surtitre">Nos disciplines</span>
+      <h2>Trouvez la danse<br>qui vous fait vibrer</h2>
+    </header>
+    <div class="grille-danses">
+      {% for d in site.data.danses %}
+      <a class="carte-danse" href="{{ '/cours/' | append: d.slug | append: '/' | relative_url }}" data-reveal style="--i:{{ forloop.index0 }}">
+        <span class="carte-danse__photo"><img src="{{ d.image_page | relative_url }}" alt="" loading="lazy" width="112" height="112"></span>
+        <h3>{{ d.nom }}</h3>
+        <p>{{ d.resume }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- VALEURS -->
+<section class="section section--vert valeurs">
+  <svg class="valeurs__courbes" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path d="M-40,300 C300,180 520,360 820,240 C1080,140 1300,300 1500,180" fill="none" stroke="rgba(246,194,28,.35)" stroke-width="2" stroke-dasharray="4 10"/><path d="M-40,120 C260,220 560,40 900,150 C1160,235 1320,110 1520,180" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="2"/></svg>
+  <div class="conteneur">
+    <header class="entete-section" data-reveal><h2>Bien plus qu'un cours de danse</h2></header>
+    <div class="grille-valeurs">
+      {% for v in site.data.valeurs %}
+      <div class="carte-valeur" data-reveal style="--i:{{ forloop.index0 }}">
+        <span class="carte-valeur__num">{{ forloop.index }}</span>
+        <h3>{{ v.titre }}</h3>
+        <p>{{ v.texte }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- HISTOIRE -->
+<section class="section section--creme histoire">
+  <div class="conteneur histoire__grille">
+    <div class="histoire__visuel" data-reveal>
+      <div class="histoire__rond" aria-hidden="true"></div>
+      <div class="histoire__photo"><img src="{{ '/images/photos/accueil-ecole.jpg' | relative_url }}" alt="L'espace d'accueil de l'école de danse Moioli" loading="lazy"></div>
+      <div class="histoire__badge">Depuis <span>1988</span></div>
+    </div>
+    <div data-reveal>
+      <span class="surtitre">Une histoire de famille</span>
+      <h2>Tous réunis par une passion commune</h2>
+      <p>Après une formation en classique puis en danse de société, c'est devenue « Maître de danse » que <strong>Solange</strong> rencontre <strong>Serge</strong>, passionné de musique. Ensemble, ils ouvrent l'école à Cognin en 1988, puis à La Motte-Servolex en 1991.</p>
+      <p>25 ans plus tard, leurs enfants <strong>Sylvain</strong> et <strong>Raphaël</strong> rejoignent l'aventure et élargissent le panel de danses, bientôt suivis de <strong>Sara</strong>. Une véritable « squadra » heureuse de partager avec vous son amour de la danse.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ÉQUIPE -->
+<section class="section section--creme section--sans-haut">
+  <div class="conteneur">
+    <header class="entete-section" data-reveal>
+      <span class="surtitre surtitre--grand">La squadra</span>
+      <h2>Des professeurs passionnés</h2>
+    </header>
+    <ul class="grille-equipe">
+      {% for p in site.data.equipe %}
+      <li class="prof" data-reveal style="--i:{{ forloop.index0 }}">
+        <div class="prof__photo"><img src="{{ p.photo | relative_url }}" alt="{{ p.nom }}, professeur à l'école Moioli" loading="lazy"></div>
+        <h3>{{ p.nom }}</h3>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="section section--vert galerie">
+  <div class="galerie__blob" data-parallax="0.1" aria-hidden="true"></div>
+  <div class="conteneur">
+    <div class="galerie__entete" data-reveal>
+      <span class="surtitre surtitre--clair">Un cadre chaleureux</span>
+      <h2>La vie de l'école en images</h2>
+    </div>
+    {% assign premier = site.data.galerie | first %}
+    {% assign debut = 0 %}
+    {% if premier.grand %}
+    <div class="galerie__une">
+      {% assign m = premier %}{% assign rang = 0 %}{% include galerie-item.html %}
+      <div class="galerie__cote">
+        {% for m in site.data.galerie offset: 1 limit: 2 %}{% assign rang = forloop.index %}{% include galerie-item.html %}{% endfor %}
+      </div>
+    </div>
+    {% assign debut = 3 %}
+    {% endif %}
+    <div class="grille-galerie">
+      {% for m in site.data.galerie offset: debut %}{% assign rang = forloop.index0 %}{% include galerie-item.html %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- APPEL SOIRÉES -->
+<section class="appel">
+  <svg class="appel__boucle" viewBox="0 0 500 500" aria-hidden="true"><path d="M250,60 C400,60 460,220 400,340 C340,460 140,470 90,340 C50,240 100,90 250,80" fill="none" stroke="#0d5b58" stroke-width="2.5" stroke-dasharray="3 10"/></svg>
+  <div class="conteneur appel__contenu" data-reveal>
+    <h2>Envie de danser dès ce soir&nbsp;?</h2>
+    <p>Nos soirées dansantes sont ouvertes à tous. Venez essayer, l'ambiance fait le reste&nbsp;!</p>
+    <div class="appel__actions">
+      <a class="bouton bouton--vert bouton--grand" href="{{ '/soirees/' | relative_url }}">Voir les soirées</a>
+      <a class="bouton bouton--contour bouton--grand" href="{{ '/tarifs/' | relative_url }}">Voir les tarifs</a>
+    </div>
+  </div>
+</section>

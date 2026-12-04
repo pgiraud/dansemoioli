@@ -1,0 +1,73 @@
+---
+layout: default
+---
+{% assign d = site.data.danses | where: "slug", page.danse | first %}
+<section class="bandeau bandeau--danse">
+  <div class="bandeau__blob" data-parallax="0.14" aria-hidden="true"></div>
+  <svg class="bandeau__courbe" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M-40,180 C300,60 560,240 900,140 C1160,60 1320,200 1520,120" fill="none" stroke="rgba(246,194,28,.4)" stroke-width="2" stroke-dasharray="4 10"/></svg>
+  <div class="conteneur danse-hero">
+    <div class="danse-hero__texte">
+      <p class="fil">Cours <span aria-hidden="true">›</span> {{ d.nom }}</p>
+      <h1>{{ d.nom }}</h1>
+      <p class="danse-hero__citation">« {{ d.citation }} »</p>
+    </div>
+    <div class="danse-hero__visuel">
+      <div class="danse-hero__anneau" aria-hidden="true"></div>
+      <img src="{{ d.image_page | relative_url }}" alt="" width="320" height="320">
+    </div>
+  </div>
+</section>
+<div class="vague" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,45 C240,95 480,5 720,35 C960,65 1200,90 1440,40 L1440,90 L0,90 Z" fill="#fbf7ea"/></svg></div>
+
+<section class="section section--creme section--serree">
+  <div class="conteneur danse-corps">
+    <div class="danse-corps__texte" data-reveal>
+      <h2>La danse</h2>
+      {% for p in d.description %}<p>{{ p }}</p>{% endfor %}
+      {{ content }}
+    </div>
+
+    <div class="danse-corps__planning" data-reveal>
+      <div class="carte-planning">
+        <h2>Planning 2026-2027</h2>
+<ul class="horaires">
+  {% for c in d.horaires %}
+  {% assign salle = site.data.salles[c.salle] %}
+  <li class="horaire">
+    <span class="horaire__niveau{% if c.niveau contains 'Débutant' %} horaire__niveau--debutant{% endif %}">{{ c.niveau }}</span>
+    <span class="horaire__quand"><strong>{{ c.jour }} {{ c.heure }}</strong> · {{ c.duree }}</span>
+    <span class="horaire__salle">Salle {{ c.salle }} <small>{{ salle.batiment }}</small></span>
+    {% if c.debut %}<span class="horaire__extra"><span class="horaire__debut">{{ c.debut }}</span></span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+        {% if d.note %}<p class="carte-planning__note">{{ d.note }}</p>{% endif %}
+        <p class="carte-planning__aide">Vous ne savez pas quel niveau vous correspond&nbsp;? Appelez-nous au <a href="tel:0479256069">04 79 25 60 69</a> ou au <a href="tel:0658101528">06 58 10 15 28</a>, nous trouverons ensemble le cours adapté.</p>
+        <div class="carte-planning__actions">
+          {% if d.inscription %}<a class="bouton" href="{{ d.inscription }}" target="_blank" rel="noopener">{{ d.inscription_libelle | default: "S'inscrire en ligne" }}</a>{% endif %}
+          <a class="bouton bouton--contour" href="{{ '/tarifs/' | relative_url }}">Voir les tarifs</a>
+        </div>
+      </div>
+      {% include salles.html %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--creme section--sans-haut">
+  <div class="conteneur essai" data-reveal>
+    <div class="essai__blob" aria-hidden="true"></div>
+    <h2>Votre premier cours est offert</h2>
+    <p>Un <strong>cours d'essai gratuit</strong> et sans engagement vous attend. Poussez la porte, on s'occupe du reste.</p>
+  </div>
+</section>
+
+<section class="section section--creme section--sans-haut">
+  <div class="conteneur autres-danses" data-reveal>
+    <h2>Les autres danses</h2>
+    <ul>
+      {% for autre in site.data.danses %}{% if autre.slug != d.slug %}
+      <li><a class="puce-danse" href="{{ '/cours/' | append: autre.slug | append: '/' | relative_url }}"><img src="{{ autre.image_page | relative_url }}" alt="" width="40" height="40" loading="lazy">{{ autre.nom }}</a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>

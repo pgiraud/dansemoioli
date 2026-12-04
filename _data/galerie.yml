@@ -1,0 +1,28 @@
+# Galerie « La vie de l'école en images » (page d'accueil).
+# Autant de photos que vous voulez : la mise en page s'adapte toute seule.
+# Photo :  - image: /images/photos/nom-du-fichier.jpg
+#            legende: "Texte décrivant la photo"
+# Vidéo YouTube :  - youtube: identifiant de la vidéo (la partie après « v= » dans le lien)
+#                    legende: "Titre de la vidéo"
+#                    grand: oui   (facultatif, pour le 1er élément : vidéo en grand, avec les 2 photos suivantes à côté)
+- youtube: Lq02JIobYus
+  legende: "Présentation vidéo"
+  grand: oui   # affichée en grand (2/3 de la largeur), les 2 photos suivantes à côté
+- image: /images/photos/soiree-blanche.jpg
+  legende: "Une soirée dansante à l'école"
+- image: /images/photos/grande-salle-lumieres.jpg
+  legende: "La grande salle, prête pour la soirée"
+- youtube: 2UNSjShENJk
+  legende: "Rally West Coast Swing 2026 - Chambéry"
+- image: /images/photos/soiree-deguisee.jpg
+  legende: "Soirée déguisée à l'école"
+- youtube: SooT8vI1v8o
+  legende: "Rally Solo Swing 2026 - Chambéry"
+- image: /images/photos/salle-soiree.jpg
+  legende: "La salle, prête pour une soirée"
+- image: /images/photos/accueil-ecole.jpg
+  legende: "L'espace d'accueil"
+- youtube: K6ecIVUG70E
+  legende: "Rally Swing 2026 - Chambéry"
+- youtube: px7faQJJ_EI
+  legende: "Rally Swing 2025 - Chambéry"

@@ -1,0 +1,102 @@
+---
+layout: default
+---
+<section class="bandeau bandeau--stage">
+  <div class="bandeau__blob" data-parallax="0.14" aria-hidden="true"></div>
+  <div class="conteneur stage-hero">
+    <p class="fil"><a href="{{ '/stages/' | relative_url }}">Stages &amp; ateliers</a> <span aria-hidden="true">›</span> {{ page.nom }}</p>
+    {% if page.video %}
+    <div class="stage-hero__affiche">
+      <video src="{{ page.video | relative_url }}" poster="{{ page.affiche | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ page.affiche_alt }}"></video>
+    </div>
+    {% endif %}
+    <div class="stage-hero__texte">
+      <span class="badge">{{ page.date_texte }}</span>
+      <h1>Stage {{ page.nom }}</h1>
+      <p class="stage-hero__accroche">{{ page.accroche }}</p>
+      <p class="stage-hero__intro">{{ page.intro }}</p>
+    </div>
+    <div class="actions-ligne actions-ligne--centre stage-hero__actions">
+      <a class="bouton bouton--grand" href="{{ page.inscription }}" target="_blank" rel="noopener">S'inscrire au stage</a>
+    </div>
+  </div>
+</section>
+<div class="vague" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,45 C240,95 480,5 720,35 C960,65 1200,90 1440,40 L1440,90 L0,90 Z" fill="#fbf7ea"/></svg></div>
+
+<!-- PLANNING -->
+<section class="section section--creme section--serree" id="planning">
+  <div class="conteneur stage-planning">
+    <header class="entete-section" data-reveal><span class="surtitre">{{ page.lieu }} · {{ page.adresse }}</span><h2>Planning et horaires</h2></header>
+    <div class="grille-planning" data-reveal>
+      <div class="grille-planning__entete" aria-hidden="true"><span></span>{% for s in page.salles %}<span>{{ s }} <em>({{ page.lieu }})</em></span>{% endfor %}</div>
+      {% for c in page.planning %}
+      <div class="creneau-stage">
+        <div class="creneau-stage__heure"><strong>{{ c.debut }}</strong><span>{{ c.fin }}</span></div>
+        {% for x in c.cours %}
+        {% if x.titre %}
+        <div class="cours-stage cours-stage--{{ x.couleur }}">
+          <span class="cours-stage__salle">{{ page.salles[forloop.index0] }}</span>
+          <strong>{{ x.titre }}</strong>
+          <span>{{ x.niveau }}</span>
+        </div>
+        {% else %}
+        <div class="cours-stage cours-stage--vide" aria-hidden="true"></div>
+        {% endif %}
+        {% endfor %}
+      </div>
+      {% endfor %}
+      {% for e in page.extras %}
+      <div class="creneau-stage creneau-stage--extra">
+        <div class="creneau-stage__heure"><strong>{{ e.debut }}</strong>{% if e.fin %}<span>{{ e.fin }}</span>{% endif %}</div>
+        <div class="cours-stage cours-stage--extra"><strong>{{ e.titre }}</strong><span>{{ e.prix }}</span></div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- NIVEAUX -->
+<section class="section section--blanc">
+  <div class="conteneur">
+    <header class="entete-section" data-reveal><h2>Quel niveau choisir&nbsp;?</h2></header>
+    <div class="grille-niveaux">
+      {% for n in page.niveaux %}
+      <article class="carte-niveau" data-reveal style="--i:{{ forloop.index0 }}">
+        <span class="carte-niveau__num">{{ forloop.index }}</span>
+        <h3>{{ n.nom }}</h3>
+        <p>{{ n.texte }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    {% if page.zoom %}
+    <div class="zoom-stage" data-reveal>
+      <h3>{{ page.zoom.titre }}</h3>
+      <p>{{ page.zoom.texte }}</p>
+      {% if page.zoom.note %}<p class="zoom-stage__note">{{ page.zoom.note }}</p>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section class="section section--creme" id="tarifs">
+  <div class="conteneur stage-tarifs">
+    <div class="carte-tarifs" data-reveal>
+      <div class="carte-tarifs__titre"><span class="pastille-euro" aria-hidden="true">€</span><h2>Tarifs</h2></div>
+      <p class="carte-tarifs__aide">Tous les forfaits incluent l'atelier rueda et la soirée. Prix par personne.</p>
+      <table class="table-tarifs">
+        <thead><tr><th scope="col">Formule</th><th scope="col">Durée</th><th scope="col">Prix</th></tr></thead>
+        <tbody>
+          {% for t in page.tarifs %}<tr><th scope="row">{{ t.formule }}</th><td class="table-tarifs__duree">{{ t.duree }}</td><td>{{ t.prix }}&nbsp;€</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="carte-inscription" data-reveal style="--i:1">
+      <div class="carte-particuliers__rond" aria-hidden="true"></div>
+      <h2>Inscriptions</h2>
+      <p>Réservez votre place en remplissant le formulaire en ligne.</p>
+      <a class="bouton bouton--grand" href="{{ page.inscription }}" target="_blank" rel="noopener">S'inscrire au stage</a>
+      <p class="carte-inscription__aide">Une question&nbsp;? <a href="tel:0479256069">04 79 25 60 69</a> · <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>
+    </div>
+  </div>
+</section>

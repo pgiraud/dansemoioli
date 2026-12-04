@@ -1,0 +1,10 @@
+# Les salles et le bâtiment où elles se trouvent.
+Pugliese:
+  batiment: Studio 201
+  adresse: 201 rue Charles Cabaud
+Compay:
+  batiment: Annexe
+  adresse: 401 rue des Champagnes
+Elvis:
+  batiment: Annexe
+  adresse: 401 rue des Champagnes
