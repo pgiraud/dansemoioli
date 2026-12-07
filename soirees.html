@@ -8,29 +8,8 @@ description: "Soirées dansantes à l'école Moioli : Vendredi Party tous les ve
 ---
 {% assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," %}
 {% assign jours = "lundi,mardi,mercredi,jeudi,vendredi,samedi,dimanche" | split: "," %}
-<section class="section section--creme section--serree">
-  <div class="conteneur deux-soirees">
-    <article class="carte-soiree" data-reveal>
-      <div class="carte-soiree__rond" aria-hidden="true"></div>
-      <span class="badge">Tous les vendredis · 21h</span>
-      <h2>Vendredi Party</h2>
-      <p>Pour concrétiser le fruit de votre travail, des soirées de mise en pratique avec animations, ciblées selon vos acquis. Un excellent moyen de progresser, mais aussi de lâcher prise et de retrouver les amis qui partagent le plaisir de danser.</p>
-      <p class="carte-soiree__prix"><strong>7&nbsp;€</strong> <span>boissons softs en libre-service incluses</span></p>
-    </article>
-    <article class="carte-soiree carte-soiree--vert" data-reveal style="--i:1">
-      <div class="carte-soiree__rond" aria-hidden="true"></div>
-      <span class="badge">21h → minuit</span>
-      <h2>Milongas</h2>
-      <p>L'univers fascinant du tango argentin, de la valse et de la milonga. En début de tanda, on se retrouve sur la piste, on s'enlace, puis, une fois que la musique est passée des oreilles au cœur… le premier pas&nbsp;!</p>
-      <p class="carte-soiree__prix"><strong>9&nbsp;€</strong> <span>avec un cocktail sans alcool fait maison</span></p>
-      <a class="lien-fleche lien-fleche--clair" href="{{ '/cours/tango/milonga/' | relative_url }}">Qu'est-ce qu'une milonga&nbsp;? →</a>
-    </article>
-  </div>
-  <p class="citation-soirees" data-reveal>Les cours vous apportent la technique&nbsp;; les soirées, l'aisance, la confiance en soi et le plaisir de partager un moment d'exception.</p>
-</section>
-
 <!-- AGENDA -->
-<section class="section section--blanc" id="agenda">
+<section class="section section--creme section--serree" id="agenda">
   <div class="conteneur agenda">
     <header class="entete-section" data-reveal>
       <span class="surtitre">De 21h à minuit</span>
@@ -64,6 +43,27 @@ description: "Soirées dansantes à l'école Moioli : Vendredi Party tous les ve
       <a class="bouton bouton--vert" href="{{ '/pdf/SE.pdf' | relative_url }}" target="_blank" rel="noopener">Télécharger l'agenda (PDF)</a>
     </div>
   </div>
+</section>
+
+<section class="section section--blanc">
+  <div class="conteneur deux-soirees">
+    <article class="carte-soiree" data-reveal>
+      <div class="carte-soiree__rond" aria-hidden="true"></div>
+      <span class="badge">Tous les vendredis · 21h</span>
+      <h2>Vendredi Party</h2>
+      <p>Pour concrétiser le fruit de votre travail, des soirées de mise en pratique avec animations, ciblées selon vos acquis. Un excellent moyen de progresser, mais aussi de lâcher prise et de retrouver les amis qui partagent le plaisir de danser.</p>
+      <p class="carte-soiree__prix"><strong>7&nbsp;€</strong> <span>boissons softs en libre-service incluses</span></p>
+    </article>
+    <article class="carte-soiree carte-soiree--vert" data-reveal style="--i:1">
+      <div class="carte-soiree__rond" aria-hidden="true"></div>
+      <span class="badge">21h → minuit</span>
+      <h2>Milongas</h2>
+      <p>L'univers fascinant du tango argentin, de la valse et de la milonga. En début de tanda, on se retrouve sur la piste, on s'enlace, puis, une fois que la musique est passée des oreilles au cœur… le premier pas&nbsp;!</p>
+      <p class="carte-soiree__prix"><strong>9&nbsp;€</strong> <span>avec un cocktail sans alcool fait maison</span></p>
+      <a class="lien-fleche lien-fleche--clair" href="{{ '/cours/tango/milonga/' | relative_url }}">Qu'est-ce qu'une milonga&nbsp;? →</a>
+    </article>
+  </div>
+  <p class="citation-soirees" data-reveal>Les cours vous apportent la technique&nbsp;; les soirées, l'aisance, la confiance en soi et le plaisir de partager un moment d'exception.</p>
 </section>
 
 <section class="section section--creme">

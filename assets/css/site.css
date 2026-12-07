@@ -585,6 +585,10 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
 .lien-fleche--clair:hover { color: #fff; }
 .citation-soirees { max-width: 760px; margin: 44px auto 0; text-align: center; font-family: var(--titres); font-size: clamp(19px, 2.2vw, 24px); color: var(--vert); line-height: 1.4; }
 .agenda { max-width: 860px; }
+.section--creme .date-soiree:not(.date-soiree--evenement) { background: #fff; box-shadow: 0 6px 18px rgba(13,91,88,.06); }
+.section--creme .date-soiree__jour { background: var(--creme); box-shadow: none; }
+.section--creme .agenda__vide { background: #fff; }
+.section--blanc .carte-soiree:not(.carte-soiree--vert) { background: var(--creme); box-shadow: none; }
 .agenda__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .date-soiree { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 20px; align-items: center; background: var(--creme); border-radius: calc(22px * var(--rf)); padding: 14px 20px 14px 14px; }
 .date-soiree[hidden] { display: none; }
