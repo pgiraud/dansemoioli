@@ -195,10 +195,11 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
   padding: 24px 22px 28px; box-shadow: 0 8px 26px rgba(13,91,88,.08); overflow: hidden; color: var(--texte);
   transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s ease;
 }
-.carte-danse::before { content: ""; position: absolute; top: -40px; right: -40px; width: 130px; height: 130px; border-radius: 50%; background: var(--jaune-doux); opacity: .7; }
+.carte-danse::before { content: ""; position: absolute; top: -44px; right: -44px; width: 140px; height: 140px; border-radius: 50%; background: var(--jaune); opacity: .85; transition: transform .4s ease; }
+.carte-danse:hover::before { transform: scale(1.12); }
 .carte-danse:hover { color: var(--texte); transform: translateY(-8px); box-shadow: 0 22px 44px rgba(13,91,88,.18); }
 .carte-danse > * { position: relative; }
-.carte-danse__photo { display: block; width: 124px; height: 124px; margin: 0 auto 14px; border-radius: 50%; overflow: hidden; box-shadow: 0 8px 18px rgba(13,91,88,.2); }
+.carte-danse__photo { display: block; width: 168px; height: 168px; margin: 0 auto 16px; border-radius: 50%; overflow: hidden; box-shadow: 0 8px 18px rgba(13,91,88,.2); }
 .carte-danse__photo img { width: 100%; height: 100%; object-fit: cover; }
 .carte-danse__tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--jaune-encre); }
 .carte-danse h3 { font-size: 22px; color: var(--vert); margin: 4px 0 6px; }
@@ -340,7 +341,8 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
   .hero__visuel { max-width: 290px; }
   .grille-danses { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .carte-danse { padding: 18px 12px 20px; border-radius: calc(22px * var(--rf)); }
-  .carte-danse__photo { width: 84px; height: 84px; margin-bottom: 10px; }
+  .carte-danse__photo { width: 112px; height: 112px; margin-bottom: 10px; }
+  .carte-danse::before { width: 100px; height: 100px; top: -34px; right: -34px; }
   .carte-danse__tag { font-size: 10.5px; letter-spacing: .06em; }
   .carte-danse h3 { font-size: 18px; }
   .carte-danse p { font-size: 13px; }
