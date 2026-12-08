@@ -96,22 +96,6 @@
     aller(0); relancer();
   });
 
-  /* Planning : filtre par danse */
-  var planning = document.querySelector('[data-planning]');
-  if (planning) {
-    var boutons = document.querySelectorAll('.filtre');
-    boutons.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var f = b.dataset.filtre;
-        boutons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        planning.querySelectorAll('.creneau').forEach(function (c) { c.hidden = f !== 'tout' && c.dataset.danse !== f; });
-        planning.querySelectorAll('.jour').forEach(function (j) {
-          j.hidden = !j.querySelector('.creneau:not([hidden])');
-        });
-      });
-    });
-  }
-
   /* Agenda des soirées : masquer les dates passées, signaler la prochaine */
   var agenda = document.querySelector('[data-agenda]');
   if (agenda) {

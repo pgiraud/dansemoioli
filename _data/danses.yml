@@ -1,327 +1,149 @@
-# Les disciplines, dans l'ordre d'affichage.
-# Pour modifier un horaire : changer la ligne correspondante dans « horaires ».
-# jour : Lundi à Vendredi · heure : 19h30 · duree : 1h · salle : Pugliese, Compay ou Elvis
-# Facultatif dans un horaire : debut (ex. « À partir du 22 janvier »)
-# inscription : lien du bouton jaune d'inscription de la page (sans lien, pas de bouton)
+# =====================================================================
+#  LES DANSES : textes et HORAIRES DES COURS
+# =====================================================================
+#  Chaque danse commence par « - nom: ». L'ordre ici = l'ordre sur le site.
+#
+#  POUR CHANGER UN HORAIRE : modifier la ligne voulue sous « horaires: ».
+#    - Une ligne = un cours. Copier-coller une ligne pour en ajouter un,
+#      la supprimer pour retirer un cours.
+#    - jour   : Lundi, Mardi, Mercredi, Jeudi ou Vendredi
+#    - heure  : écrire comme ceci → "19h30"
+#    - duree  : "1h", "1h30"…
+#    - salle  : "Pugliese" ou "Compay" ou "Elvis" (adresses dans salles.yml)
+#    - debut  : facultatif, s'affiche en pastille (ex. "À partir du 22 janvier")
+#
+#  RÈGLES À RESPECTER (sinon le site ne se met pas à jour) :
+#    - garder les guillemets droits "…" autour des textes ;
+#    - garder exactement les mêmes espaces en début de ligne ;
+#    - ne jamais utiliser la touche Tab.
+#
+#  inscription : lien du bouton jaune « S'inscrire au… ». Mettre un # devant
+#  la ligne (ou la supprimer) pour cacher le bouton.
+# =====================================================================
 
-- nom: Rock'n'roll
-  slug: rock
-  tag: Danse de bal
-  image: /images/danses/rock.png
-  image_page: /images/danses/rock-page.png
-  resume: La danse de bal incontournable, sautée et pleine de peps.
-  accroche: 'La danse festive par excellence : sautée, rythmée et joyeuse. Parfaite pour débuter et s''amuser dès le premier soir, en couple.'
-  citation: Optez pour l'indémodable
-  description:
-  - Danse de l'après-guerre, avec une musique rythmée, entraînante et reconnaissable entre toutes, le rock est l'indémodable qui vous donnera plaisir à danser à deux.
-  meta: Cours de rock'n'roll à La Motte-Servolex, près de Chambéry. Débutants à avancés, dans une ambiance festive.
+
+# ---------------------------------------------------------------- ROCK'N'ROLL
+- nom: "Rock'n'roll"
+  slug: rock            # adresse de la page : /cours/rock/ (ne pas changer)
+  image_page: "/images/danses/rock-page.png"
+  resume: "La danse de bal incontournable, sautée et pleine de peps."     # texte de la carte sur l'accueil
+  citation: "Optez pour l'indémodable"
+  description:              # un paragraphe par tiret
+    - "Danse de l'après-guerre, avec une musique rythmée, entraînante et reconnaissable entre toutes, le rock est l'indémodable qui vous donnera plaisir à danser à deux."
   inscription_libelle: "S'inscrire au Rock"
-  inscription: https://forms.gle/o7Zr5uEn1CP91nf59
+  inscription: "https://forms.gle/o7Zr5uEn1CP91nf59"
   horaires:
-  - niveau: Débutant janvier
-    jour: Vendredi
-    heure: 19h
-    duree: 1h
-    salle: Pugliese
-    debut: À partir du 22 janvier
-  - niveau: Débutant
-    jour: Mercredi
-    heure: 19h30
-    duree: 1h
-    salle: Elvis
-  - niveau: Débutant
-    jour: Jeudi
-    heure: 19h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Intermédiaire 1
-    jour: Mercredi
-    heure: 18h30
-    duree: 1h
-    salle: Compay
-  - niveau: Intermédiaire 1
-    jour: Mercredi
-    heure: 20h30
-    duree: 1h
-    salle: Elvis
-  - niveau: Intermédiaire 1
-    jour: Jeudi
-    heure: 19h30
-    duree: 1h
-    salle: Compay
-  - niveau: Intermédiaire 2
-    jour: Lundi
-    heure: 19h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Intermédiaire 2
-    jour: Mardi
-    heure: 21h
-    duree: 1h
-    salle: Elvis
-  - niveau: Intermédiaire 3
-    jour: Mercredi
-    heure: 19h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Avancé
-    jour: Mardi
-    heure: 19h
-    duree: 1h
-    salle: Compay
+    - { niveau: "Débutant janvier", jour: "Vendredi", heure: "19h", duree: "1h", salle: "Pugliese", debut: "À partir du 22 janvier" }
+    - { niveau: "Débutant", jour: "Mercredi", heure: "19h30", duree: "1h", salle: "Elvis" }
+    - { niveau: "Débutant", jour: "Jeudi", heure: "19h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Intermédiaire 1", jour: "Mercredi", heure: "18h30", duree: "1h", salle: "Compay" }
+    - { niveau: "Intermédiaire 1", jour: "Mercredi", heure: "20h30", duree: "1h", salle: "Elvis" }
+    - { niveau: "Intermédiaire 1", jour: "Jeudi", heure: "19h30", duree: "1h", salle: "Compay" }
+    - { niveau: "Intermédiaire 2", jour: "Lundi", heure: "19h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Intermédiaire 2", jour: "Mardi", heure: "21h", duree: "1h", salle: "Elvis" }
+    - { niveau: "Intermédiaire 3", jour: "Mercredi", heure: "19h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Avancé", jour: "Mardi", heure: "19h", duree: "1h", salle: "Compay" }
 
-- nom: Salsa / Bachata
-  slug: salsa
-  tag: Latines
-  image: /images/danses/salsa.png
-  image_page: /images/danses/salsa-page.png
-  resume: Les latines sensuelles et festives, à danser à deux.
-  accroche: 'Chaleur, musicalité et connexion : la salsa cubaine et la bachata vous emmènent sur les rythmes latinos, pour un vrai moment de partage.'
-  citation: Plongez dans la culture latino !
-  description:
-  - Découvrez ce cocktail de rythme et de bonne humeur dont les ingrédients sont la salsa cubaine et la bachata. Festives, ludiques et dans l'air du temps, elles sauront vous ravir par leur énergie et leur accessibilité.
-  - La salsa est une danse improvisée qui se danse généralement à deux, mais que l'on peut aussi pratiquer seul (salsa suelta) ou à plusieurs couples (rueda de casino). La bachata, venue de République dominicaine, saura vous séduire par sa richesse musicale et ses mélodies enchanteresses.
-  note: Les cours sont composés d'environ 70 % de salsa et 30 % de bachata.
-  meta: Cours de salsa cubaine et de bachata à La Motte-Servolex, près de Chambéry. Débutants à avancés, ambiance festive.
+# ---------------------------------------------------------------- SALSA / BACHATA
+- nom: "Salsa / Bachata"
+  slug: salsa            # adresse de la page : /cours/salsa/ (ne pas changer)
+  image_page: "/images/danses/salsa-page.png"
+  resume: "Les latines sensuelles et festives, à danser à deux."     # texte de la carte sur l'accueil
+  citation: "Plongez dans la culture latino !"
+  description:              # un paragraphe par tiret
+    - "Découvrez ce cocktail de rythme et de bonne humeur dont les ingrédients sont la salsa cubaine et la bachata. Festives, ludiques et dans l'air du temps, elles sauront vous ravir par leur énergie et leur accessibilité."
+    - "La salsa est une danse improvisée qui se danse généralement à deux, mais que l'on peut aussi pratiquer seul (salsa suelta) ou à plusieurs couples (rueda de casino). La bachata, venue de République dominicaine, saura vous séduire par sa richesse musicale et ses mélodies enchanteresses."
+  note: "Les cours sont composés d'environ 70 % de salsa et 30 % de bachata."
   inscription_libelle: "S'inscrire à la Salsa / Bachata"
-  inscription: https://forms.gle/uL4Xo3ynd57CGLM48
+  inscription: "https://forms.gle/uL4Xo3ynd57CGLM48"
   horaires:
-  - niveau: Débutant janvier
-    jour: Vendredi
-    heure: 20h
-    duree: 1h
-    salle: Pugliese
-    debut: À partir du 22 janvier
-  - niveau: Débutant
-    jour: Lundi
-    heure: 20h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Débutant
-    jour: Mercredi
-    heure: 20h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Intermédiaire 1
-    jour: Lundi
-    heure: 21h
-    duree: 1h
-    salle: Compay
-  - niveau: Intermédiaire 1
-    jour: Jeudi
-    heure: 18h30
-    duree: 1h
-    salle: Elvis
-  - niveau: Intermédiaire 2
-    jour: Lundi
-    heure: 19h
-    duree: 1h
-    salle: Elvis
-  - niveau: Intermédiaire 2
-    jour: Mardi
-    heure: 20h
-    duree: 1h
-    salle: Compay
-  - niveau: Intermédiaire 2
-    jour: Vendredi
-    heure: 19h
-    duree: 1h
-    salle: Compay
-  - niveau: Avancé
-    jour: Lundi
-    heure: 20h
-    duree: 1h
-    salle: Elvis
-  - niveau: Avancé
-    jour: Mercredi
-    heure: 21h
-    duree: 1h
-    salle: Compay
+    - { niveau: "Débutant janvier", jour: "Vendredi", heure: "20h", duree: "1h", salle: "Pugliese", debut: "À partir du 22 janvier" }
+    - { niveau: "Débutant", jour: "Lundi", heure: "20h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Débutant", jour: "Mercredi", heure: "20h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Intermédiaire 1", jour: "Lundi", heure: "21h", duree: "1h", salle: "Compay" }
+    - { niveau: "Intermédiaire 1", jour: "Jeudi", heure: "18h30", duree: "1h", salle: "Elvis" }
+    - { niveau: "Intermédiaire 2", jour: "Lundi", heure: "19h", duree: "1h", salle: "Elvis" }
+    - { niveau: "Intermédiaire 2", jour: "Mardi", heure: "20h", duree: "1h", salle: "Compay" }
+    - { niveau: "Intermédiaire 2", jour: "Vendredi", heure: "19h", duree: "1h", salle: "Compay" }
+    - { niveau: "Avancé", jour: "Lundi", heure: "20h", duree: "1h", salle: "Elvis" }
+    - { niveau: "Avancé", jour: "Mercredi", heure: "21h", duree: "1h", salle: "Compay" }
 
-- nom: Lindy-Hop / Balboa
-  slug: lindy
-  tag: Swing
-  image: /images/danses/lindy.png
-  image_page: /images/danses/lindy-page.png
-  resume: Le swing des années 30, énergique et complice.
-  accroche: 'Le swing authentique des années 30-40 : énergique, ludique et improvisé. Le Balboa, plus proche, s''apprécie sur les tempos rapides.'
-  citation: Pour les passionnés de swing
-  description:
-  - Le Lindy Hop est l'ancêtre du rock. Là où le rock est très carré, il se rapproche du boogie-woogie avec un style « swingué », arrondi. C'est une danse extrêmement riche, fun, qui respire la joie de vivre.
-  - Le Balboa est une danse swing née dans les années 1920 sur la côte Ouest des États-Unis, dans la péninsule de Balboa. Elle se danse le plus souvent en 8 temps sur des musiques swing, et ses jeux de jambes sont particulièrement adaptés aux tempos rapides.
-  note: 'Les cours d''1h30 comprennent 1h de Lindy Hop et 30 min de Balboa.'
-  meta: Cours de Lindy Hop et de Balboa à La Motte-Servolex, près de Chambéry. Pour les passionnés de swing, débutants à avancés.
-  inscription_libelle: "S'inscrire au Lindy Hop"
+# ---------------------------------------------------------------- LINDY-HOP / BALBOA
+- nom: "Lindy-Hop / Balboa"
+  slug: lindy            # adresse de la page : /cours/lindy/ (ne pas changer)
+  image_page: "/images/danses/lindy-page.png"
+  resume: "Le swing des années 30, énergique et complice."     # texte de la carte sur l'accueil
+  citation: "Pour les passionnés de swing"
+  description:              # un paragraphe par tiret
+    - "Le Lindy Hop est l'ancêtre du rock. Là où le rock est très carré, il se rapproche du boogie-woogie avec un style « swingué », arrondi. C'est une danse extrêmement riche, fun, qui respire la joie de vivre."
+    - "Le Balboa est une danse swing née dans les années 1920 sur la côte Ouest des États-Unis, dans la péninsule de Balboa. Elle se danse le plus souvent en 8 temps sur des musiques swing, et ses jeux de jambes sont particulièrement adaptés aux tempos rapides."
+  note: "Les cours d'1h30 comprennent 1h de Lindy Hop et 30 min de Balboa."
   horaires:
-  - niveau: Débutant
-    jour: Mardi
-    heure: 18h30
-    duree: 1h30
-    salle: Elvis
-  - niveau: Intermédiaire 1
-    jour: Mardi
-    heure: 20h30
-    duree: 1h30
-    salle: Pugliese
-  - niveau: Intermédiaire 2
-    jour: Jeudi
-    heure: 20h30
-    duree: 1h30
-    salle: Compay
-  - niveau: Avancé
-    jour: Mercredi
-    heure: 19h30
-    duree: 1h30
-    salle: Compay
+    - { niveau: "Débutant", jour: "Mardi", heure: "18h30", duree: "1h30", salle: "Elvis" }
+    - { niveau: "Intermédiaire 1", jour: "Mardi", heure: "20h30", duree: "1h30", salle: "Pugliese" }
+    - { niveau: "Intermédiaire 2", jour: "Jeudi", heure: "20h30", duree: "1h30", salle: "Compay" }
+    - { niveau: "Avancé", jour: "Mercredi", heure: "19h30", duree: "1h30", salle: "Compay" }
 
-- nom: Tango Argentin
-  slug: tango
-  tag: Passion
-  image: /images/danses/tango.png
-  image_page: /images/danses/tango-page.png
-  resume: Élégance, écoute et intensité de l'abrazo.
-  accroche: L'art de l'écoute et de l'abrazo. Une danse d'improvisation intense et élégante où chaque pas se murmure entre les partenaires.
-  citation: Harmonie, complicité et élégance
-  description:
-  - Le tango est une danse populaire née à la fin du XIXe siècle sur les rives du Río de la Plata.
-  - 'Découvrez une danse d''improvisation et d''émotion qui laisse toute sa place à l''interprétation musicale. Vous danserez également ses variantes : la valse argentine et la milonga.'
-  meta: Cours de tango argentin, milonga et valse argentine à La Motte-Servolex, près de Chambéry. Milongas mensuelles à l'école.
-  inscription_libelle: "S'inscrire au Tango"
+# ---------------------------------------------------------------- TANGO ARGENTIN
+- nom: "Tango Argentin"
+  slug: tango            # adresse de la page : /cours/tango/ (ne pas changer)
+  image_page: "/images/danses/tango-page.png"
+  resume: "Élégance, écoute et intensité de l'abrazo."     # texte de la carte sur l'accueil
+  citation: "Harmonie, complicité et élégance"
+  description:              # un paragraphe par tiret
+    - "Le tango est une danse populaire née à la fin du XIXe siècle sur les rives du Río de la Plata."
+    - "Découvrez une danse d'improvisation et d'émotion qui laisse toute sa place à l'interprétation musicale. Vous danserez également ses variantes : la valse argentine et la milonga."
   horaires:
-  - niveau: Débutant / fondamentaux
-    jour: Jeudi
-    heure: 20h30
-    duree: 1h30
-    salle: Elvis
-  - niveau: Intermédiaire
-    jour: Lundi
-    heure: 18h30
-    duree: 1h30
-    salle: Compay
-  - niveau: Avancé
-    jour: Mercredi
-    heure: 18h
-    duree: 1h30
-    salle: Pugliese
+    - { niveau: "Débutant / fondamentaux", jour: "Jeudi", heure: "20h30", duree: "1h30", salle: "Elvis" }
+    - { niveau: "Intermédiaire", jour: "Lundi", heure: "18h30", duree: "1h30", salle: "Compay" }
+    - { niveau: "Avancé", jour: "Mercredi", heure: "18h", duree: "1h30", salle: "Pugliese" }
 
-- nom: West Coast Swing
-  slug: westcoastswing
-  tag: Swing moderne
-  image: /images/danses/westcoastswing.png
-  image_page: /images/danses/westcoastswing-page.png
-  resume: Fluide et moderne, sur toutes les musiques.
-  accroche: 'Souple, élastique et terriblement addictif : le West Coast se danse sur la pop, la soul ou le blues d''aujourd''hui. La danse tendance.'
-  citation: La danse dont vous ne pourrez plus vous passer !
-  description:
-  - Le West Coast Swing est une danse à deux de style swing, issue du Lindy Hop.
-  - 'Très tendance aujourd''hui, elle laisse une grande part à l''improvisation et se pratique sur un vaste éventail de styles musicaux : pop, funk, dance, country, jazz, blues, RnB, hip-hop…'
-  meta: Cours de West Coast Swing à La Motte-Servolex, près de Chambéry. Du débutant à l'avancé, sur toutes les musiques actuelles.
+# ---------------------------------------------------------------- WEST COAST SWING
+- nom: "West Coast Swing"
+  slug: westcoastswing            # adresse de la page : /cours/westcoastswing/ (ne pas changer)
+  image_page: "/images/danses/westcoastswing-page.png"
+  resume: "Fluide et moderne, sur toutes les musiques."     # texte de la carte sur l'accueil
+  citation: "La danse dont vous ne pourrez plus vous passer !"
+  description:              # un paragraphe par tiret
+    - "Le West Coast Swing est une danse à deux de style swing, issue du Lindy Hop."
+    - "Très tendance aujourd'hui, elle laisse une grande part à l'improvisation et se pratique sur un vaste éventail de styles musicaux : pop, funk, dance, country, jazz, blues, RnB, hip-hop…"
   inscription_libelle: "S'inscrire au West Coast Swing"
-  inscription: https://forms.gle/xmHhYGYV2ivZLz3R8
+  inscription: "https://forms.gle/xmHhYGYV2ivZLz3R8"
   horaires:
-  - niveau: Débutant janvier
-    jour: Vendredi
-    heure: 20h
-    duree: 1h
-    salle: Elvis
-    debut: À partir du 22 janvier
-  - niveau: Débutant
-    jour: Lundi
-    heure: 18h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Débutant
-    jour: Mardi
-    heure: 21h
-    duree: 1h
-    salle: Compay
-  - niveau: Débutant
-    jour: Jeudi
-    heure: 18h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Intermédiaire 1
-    jour: Mardi
-    heure: 20h
-    duree: 1h
-    salle: Elvis
-  - niveau: Intermédiaire 1
-    jour: Jeudi
-    heure: 18h30
-    duree: 1h
-    salle: Elvis
-  - niveau: Intermédiaire 2
-    jour: Mardi
-    heure: 19h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Intermédiaire 2
-    jour: Jeudi
-    heure: 20h30
-    duree: 1h
-    salle: Pugliese
-  - niveau: Avancé 1
-    jour: Vendredi
-    heure: 20h
-    duree: 1h
-    salle: Compay
-  - niveau: Avancé 1
-    jour: Lundi
-    heure: 20h
-    duree: 1h
-    salle: Compay
-  - niveau: Avancé 2
-    jour: Jeudi
-    heure: 19h30
-    duree: 1h
-    salle: Elvis
+    - { niveau: "Débutant janvier", jour: "Vendredi", heure: "20h", duree: "1h", salle: "Elvis", debut: "À partir du 22 janvier" }
+    - { niveau: "Débutant", jour: "Lundi", heure: "18h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Débutant", jour: "Mardi", heure: "21h", duree: "1h", salle: "Compay" }
+    - { niveau: "Débutant", jour: "Jeudi", heure: "18h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Intermédiaire 1", jour: "Mardi", heure: "20h", duree: "1h", salle: "Elvis" }
+    - { niveau: "Intermédiaire 1", jour: "Jeudi", heure: "18h30", duree: "1h", salle: "Elvis" }
+    - { niveau: "Intermédiaire 2", jour: "Mardi", heure: "19h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Intermédiaire 2", jour: "Jeudi", heure: "20h30", duree: "1h", salle: "Pugliese" }
+    - { niveau: "Avancé 1", jour: "Vendredi", heure: "20h", duree: "1h", salle: "Compay" }
+    - { niveau: "Avancé 1", jour: "Lundi", heure: "20h", duree: "1h", salle: "Compay" }
+    - { niveau: "Avancé 2", jour: "Jeudi", heure: "19h30", duree: "1h", salle: "Elvis" }
 
-- nom: Kizomba
-  slug: kizomba
-  tag: Afro-latines
-  image: /images/danses/kizomba.png
-  image_page: /images/danses/kizomba-page.png
-  resume: Douce et connectée, venue d'Angola.
-  accroche: Tout en douceur et en connexion, la kizomba venue d'Angola séduit par sa musicalité sensuelle et sa marche fluide, accessible à tous.
-  citation: Sensuelle et fusionnelle
-  description:
-  - 'Venue tout droit d''Angola, la kizomba est très tendance depuis quelques années. À la base, c''est un mélange de semba et de tango : on l''appelle d''ailleurs à juste titre le « tango d''Afrique ».'
-  - Son voyage à travers les continents l'a fait évoluer en y associant des pas d'influence latine et urbaine pour devenir l'urban kiz. Sensuelle, élégante et technique, elle crée une véritable symbiose entre les danseurs et la musique.
-  meta: Cours de kizomba et d'urban kiz à La Motte-Servolex, près de Chambéry. Une danse sensuelle et connectée, accessible à tous.
-  inscription_libelle: "S'inscrire à la Kizomba"
+# ---------------------------------------------------------------- KIZOMBA
+- nom: "Kizomba"
+  slug: kizomba            # adresse de la page : /cours/kizomba/ (ne pas changer)
+  image_page: "/images/danses/kizomba-page.png"
+  resume: "Douce et connectée, venue d'Angola."     # texte de la carte sur l'accueil
+  citation: "Sensuelle et fusionnelle"
+  description:              # un paragraphe par tiret
+    - "Venue tout droit d'Angola, la kizomba est très tendance depuis quelques années. À la base, c'est un mélange de semba et de tango : on l'appelle d'ailleurs à juste titre le « tango d'Afrique »."
+    - "Son voyage à travers les continents l'a fait évoluer en y associant des pas d'influence latine et urbaine pour devenir l'urban kiz. Sensuelle, élégante et technique, elle crée une véritable symbiose entre les danseurs et la musique."
   horaires:
-  - niveau: Débutant
-    jour: Lundi
-    heure: 21h
-    duree: 1h
-    salle: Elvis
-  - niveau: Inter / Avancé
-    jour: Vendredi
-    heure: 19h
-    duree: 1h
-    salle: Elvis
+    - { niveau: "Débutant", jour: "Lundi", heure: "21h", duree: "1h", salle: "Elvis" }
+    - { niveau: "Inter / Avancé", jour: "Vendredi", heure: "19h", duree: "1h", salle: "Elvis" }
 
-- nom: Solo Swing
-  slug: soloswing
-  tag: Swing solo
-  image: /images/danses/soloswing.png
-  image_page: /images/danses/soloswing-page.png
-  resume: 'Le swing en solo : rythme et personnalité.'
-  accroche: 'Le swing sans partenaire : Charleston, jazz roots et authentic jazz. On travaille le rythme, le style et l''énergie, seul(e) mais ensemble.'
-  citation: Donnez du groove à votre danse
-  description:
-  - Le solo swing est la danse afro-américaine solo des années swing (1920-1940), descendante de certaines danses africaines et du charleston, contemporaine du Lindy Hop et des claquettes.
-  - Le jazz roots inclut les danses (solo ou de groupe) des années swing comme le Shim Sham, le Big Apple ou le Tranky Doo, et intègre de nombreux pas issus du charleston. Vous prendrez plaisir à vous défouler sur des musiques swing tout en améliorant votre style et votre gestuelle.
-  meta: Cours de solo swing et de jazz roots (charleston, Shim Sham) à La Motte-Servolex, près de Chambéry. Sans partenaire.
-  inscription_libelle: "S'inscrire au Solo Swing"
+# ---------------------------------------------------------------- SOLO SWING
+- nom: "Solo Swing"
+  slug: soloswing            # adresse de la page : /cours/soloswing/ (ne pas changer)
+  image_page: "/images/danses/soloswing-page.png"
+  resume: "Le swing en solo : rythme et personnalité."     # texte de la carte sur l'accueil
+  citation: "Donnez du groove à votre danse"
+  description:              # un paragraphe par tiret
+    - "Le solo swing est la danse afro-américaine solo des années swing (1920-1940), descendante de certaines danses africaines et du charleston, contemporaine du Lindy Hop et des claquettes."
+    - "Le jazz roots inclut les danses (solo ou de groupe) des années swing comme le Shim Sham, le Big Apple ou le Tranky Doo, et intègre de nombreux pas issus du charleston. Vous prendrez plaisir à vous défouler sur des musiques swing tout en améliorant votre style et votre gestuelle."
   horaires:
-  - niveau: Débutant / intermédiaire
-    jour: Mercredi
-    heure: 18h30
-    duree: 1h
-    salle: Elvis
-  - niveau: Inter / Avancé
-    jour: Mardi
-    heure: 18h30
-    duree: 1h
-    salle: Pugliese
+    - { niveau: "Débutant / intermédiaire", jour: "Mercredi", heure: "18h30", duree: "1h", salle: "Elvis" }
+    - { niveau: "Inter / Avancé", jour: "Mardi", heure: "18h30", duree: "1h", salle: "Pugliese" }

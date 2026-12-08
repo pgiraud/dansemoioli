@@ -5,6 +5,18 @@
 # image : visuel en haut de la carte (facultatif), par ex. un morceau de l'affiche
 # programme : lien d'un PDF (facultatif), par ex. /pdf/stages/sabado-latino.pdf
 # Les stages passés disparaissent automatiquement de la page.
+#
+# MODÈLE À COPIER pour ajouter un stage (enlever les # au début de chaque ligne,
+# le placer dans la liste à sa date, garder les 2 espaces devant chaque ligne) :
+#
+# - nom: "Nom du stage"
+#   id: nom-du-stage
+#   date: 2027-05-15
+#   quand: "Samedi 15 mai 2027"
+#   danses: [Rock, Salsa]
+#   texte: "Une phrase de présentation."
+#   inscription: "https://forms.gle/..."
+#   programme: ""
 - nom: Sabado Latino
   # Désactivé pour le moment : enlever les # devant page, image et inscription pour le réactiver
   id: sabado-latino

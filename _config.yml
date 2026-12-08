@@ -23,8 +23,13 @@ reseaux:
 permalink: pretty
 markdown: kramdown
 
+# Génère automatiquement /sitemap.xml pour Google
+plugins:
+  - jekyll-sitemap
+
 exclude:
   - README.md
+  - MODIFIER-LE-SITE.md
   - Gemfile
   - Gemfile.lock
   - vendor

@@ -10,6 +10,8 @@ Site statique Jekyll, prévu pour être publié par GitHub Pages à la place de 
 - Tarifs, Infos pratiques, Cours particuliers et prestations (`cours-prives/`), Mentions légales
 
 ## Où modifier quoi
+**Guide pas à pas pour les mises à jour courantes (horaires, tarifs, stages, soirées…) : voir `MODIFIER-LE-SITE.md`.**
+
 - `_data/une.yml` : carrousel « À la une » (affiches animées en vidéo 1400 × 560, ou actualités avec texte)
 - `_data/danses.yml` : disciplines, textes, horaires, bouton et lien d'inscription de chaque danse
 - `_data/salles.yml` : salles et bâtiments
@@ -24,6 +26,12 @@ Site statique Jekyll, prévu pour être publié par GitHub Pages à la place de 
 
 ## Ajouter un stage détaillé
 Copier `stages/sabado-latino.html`, changer les informations en tête du fichier (date, planning, niveaux, tarifs, lien d'inscription), puis ajouter `page:` et `image:` à la carte correspondante dans `_data/stages.yml`.
+
+## Fichiers techniques
+- `CNAME` : nom de domaine www.dansemoioli.com (à garder)
+- `robots.txt` et plan du site `/sitemap.xml` (généré automatiquement) pour Google
+- `404.html` : page affichée quand une adresse n'existe pas
+- `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` : icônes de l'onglet et des téléphones
 
 ## Voir le site en local
     jekyll serve
