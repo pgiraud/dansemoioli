@@ -895,6 +895,7 @@ html { scroll-padding-top: 90px; }
 .carte-particuliers--blanc .carte-particuliers__prix span { color: var(--texte-doux); }
 .carte-particuliers--blanc a { color: var(--vert); }
 
+.entete-section__chapeau { font-size: 17px; color: var(--texte-doux); margin: 12px 0 0; line-height: 1.5; }
 /* ---------- Animations réduites ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
