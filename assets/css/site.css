@@ -877,6 +877,24 @@ html { scroll-padding-top: 90px; }
   .cours-stage--extra { grid-auto-flow: row; }
 }
 
+
+/* Page Tarifs : cours collectifs en vert, cours particuliers en blanc */
+.carte-tarifs--vert { background: var(--vert); color: #fff; box-shadow: 0 14px 36px rgba(13,91,88,.2); }
+.carte-tarifs--vert h2 { color: #fff; }
+.carte-tarifs--vert .carte-tarifs__aide { color: var(--vert-clair); }
+.carte-tarifs--vert .table-tarifs th, .carte-tarifs--vert .table-tarifs td { border-top-color: rgba(255,255,255,.14); }
+.carte-tarifs--vert .table-tarifs thead th { color: var(--vert-pale); }
+.carte-tarifs--vert .table-tarifs tbody th { color: #fff; }
+.carte-tarifs--vert .table-tarifs td { color: var(--jaune); }
+.carte-tarifs--vert .table-tarifs tbody tr:hover { background: rgba(255,255,255,.06); }
+.carte-particuliers--blanc { background: #fff; color: var(--texte); box-shadow: 0 14px 36px rgba(13,91,88,.1); }
+.carte-particuliers--blanc .carte-particuliers__rond { background: var(--jaune-doux); }
+.carte-particuliers--blanc h2 { color: var(--vert); }
+.carte-particuliers--blanc .carte-particuliers__sous, .carte-particuliers--blanc .carte-particuliers__note { color: var(--gris-vert); }
+.carte-particuliers--blanc .carte-particuliers__prix strong { color: var(--vert); }
+.carte-particuliers--blanc .carte-particuliers__prix span { color: var(--texte-doux); }
+.carte-particuliers--blanc a { color: var(--vert); }
+
 /* ---------- Animations réduites ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
