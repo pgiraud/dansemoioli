@@ -7,7 +7,8 @@
 - video: /images/une/nouveaux-cours-debutants.mp4
   affiche: /images/une/nouveaux-cours-debutants.jpg
   alt: "Nouveaux cours débutants à partir du vendredi 22 janvier : rock'n'roll le vendredi à 19h, salsa / bachata et West Coast Swing le vendredi à 20h. Tarif spécial : 210 € par personne, de février à juin inclus."
-- video: /images/une/sabado-latino-2027.mp4
-  affiche: /images/une/sabado-latino-2027.jpg
-  lien: /stages/sabado-latino/
-  alt: "Stage et soirée Sabado Latino le samedi 6 février 2027 : salsa, bachata, kizomba, rueda, cha cha. Soirée à 21h30."
+# Sabado Latino : retiré du carrousel pour le moment (enlever les # pour le remettre)
+# - video: /images/une/sabado-latino-2027.mp4
+#   affiche: /images/une/sabado-latino-2027.jpg
+#   lien: /stages/sabado-latino/
+#   alt: "Stage et soirée Sabado Latino le samedi 6 février 2027 : salsa, bachata, kizomba, rueda, cha cha. Soirée à 21h30."

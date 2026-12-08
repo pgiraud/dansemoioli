@@ -6,14 +6,16 @@
 # programme : lien d'un PDF (facultatif), par ex. /pdf/stages/sabado-latino.pdf
 # Les stages passés disparaissent automatiquement de la page.
 - nom: Sabado Latino
+  # Désactivé pour le moment : enlever les # devant page, image et inscription pour le réactiver
   id: sabado-latino
   date: 2027-02-06
   quand: Samedi 6 février 2027
   danses: [Salsa, Bachata, Kizomba, Cha cha cubano, Rueda]
   texte: "L'évènement latino qui ensoleille votre samedi ! Stages de 11h à 19h, atelier rueda et soirée."
-  page: /stages/sabado-latino/
-  image: /images/stages/sabado-latino-vignette.jpg
-  inscription: https://docs.google.com/forms/d/e/1FAIpQLSeM7F37AbrRO0kG8quonj06MPzM49Dn3s1rnhVPj8-KsK_ljQ/viewform
+  #page: /stages/sabado-latino/
+  #image: /images/stages/sabado-latino-vignette.jpg
+  inscription: ""
+  #inscription: https://docs.google.com/forms/d/e/1FAIpQLSeM7F37AbrRO0kG8quonj06MPzM49Dn3s1rnhVPj8-KsK_ljQ/viewform
   programme: ""
 - nom: West Ur Day
   id: west-ur-day
