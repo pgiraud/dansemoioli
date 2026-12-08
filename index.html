@@ -103,7 +103,7 @@ title: Accueil
     <div class="grille-valeurs">
       {% for v in site.data.valeurs %}
       <div class="carte-valeur" data-reveal style="--i:{{ forloop.index0 }}">
-        <span class="carte-valeur__num">{{ forloop.index }}</span>
+        <span class="carte-valeur__picto">{% include picto.html %}</span>
         <h3>{{ v.titre }}</h3>
         <p>{{ v.texte }}</p>
       </div>

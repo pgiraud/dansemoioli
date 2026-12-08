@@ -1,8 +1,13 @@
+# icone : famille, coeur, horloge ou tarif
 - titre: "Une structure familiale"
+  icone: famille
   texte: "Une école tenue par une même famille, où l'on vous connaît par votre prénom."
 - titre: "Un cadre chaleureux"
+  icone: coeur
   texte: "Un espace convivial et une ambiance amicale, pour danser en toute confiance."
 - titre: "Des horaires souples"
+  icone: horloge
   texte: "Des créneaux nombreux et flexibles pour s'adapter à votre emploi du temps."
 - titre: "Des tarifs accessibles"
+  icone: tarif
   texte: "Apprendre à danser sans se ruiner, avec un premier cours toujours offert."

@@ -210,7 +210,7 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
 .grille-valeurs { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; }
 .carte-valeur { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: calc(26px * var(--rf)); padding: 30px 26px; transition: transform .3s ease, background .3s ease, border-color .3s ease; }
 .carte-valeur:hover { background: rgba(246,194,28,.14); border-color: rgba(246,194,28,.3); transform: translateY(-6px); }
-.carte-valeur__num { font-family: var(--titres); font-weight: 700; font-size: 28px; color: var(--vert-fonce); width: 56px; height: 56px; border-radius: 50% 50% 46% 54% / 54% 46% 54% 46%; background: var(--jaune); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+.carte-valeur__picto { color: var(--vert-fonce); width: 60px; height: 60px; border-radius: 50% 50% 46% 54% / 54% 46% 54% 46%; background: var(--jaune); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
 .carte-valeur h3 { font-size: 21px; margin: 0 0 8px; }
 .carte-valeur p { font-size: 15px; color: var(--vert-pale); margin: 0; line-height: 1.5; }
 
@@ -348,7 +348,8 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
   .carte-danse p { font-size: 13px; }
   .grille-valeurs { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .carte-valeur { padding: 22px 16px; }
-  .carte-valeur__num { width: 44px; height: 44px; font-size: 22px; margin-bottom: 12px; }
+  .carte-valeur__picto { width: 48px; height: 48px; margin-bottom: 12px; }
+  .carte-valeur__picto svg { width: 24px; height: 24px; }
   .carte-valeur h3 { font-size: 17px; }
   .carte-valeur p { font-size: 13.5px; }
   .grille-equipe { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px 18px; }
