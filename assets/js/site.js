@@ -64,6 +64,9 @@
       Array.prototype.forEach.call(points.children, function (p, pi) { p.setAttribute('aria-current', pi === i ? 'true' : 'false'); });
       Array.prototype.forEach.call(slides, function (s, si) { s.setAttribute('aria-hidden', si === i ? 'false' : 'true'); s.inert = si !== i; });
       ajuster();
+      /* l'affiche animée qui arrive repart du début */
+      var v = slides[i].querySelector('video');
+      if (v && !reduit) { try { v.currentTime = 0; var lecture = v.play(); if (lecture && lecture.catch) lecture.catch(function () {}); } catch (e) {} }
     }
     /* la hauteur du carrousel suit celle de l'actualité affichée */
     function ajuster() { piste.style.height = slides[i].offsetHeight + 'px'; }
@@ -74,7 +77,7 @@
     });
     function relancer() {
       clearInterval(minuterie);
-      if (!reduit) minuterie = setInterval(function () { aller(i + 1); }, 6000);
+      if (!reduit) minuterie = setInterval(function () { aller(i + 1); }, 10000); /* 10 secondes par affiche */
     }
     c.querySelector('.carrousel__fleche--prec').addEventListener('click', function () { aller(i - 1); relancer(); });
     c.querySelector('.carrousel__fleche--suiv').addEventListener('click', function () { aller(i + 1); relancer(); });
