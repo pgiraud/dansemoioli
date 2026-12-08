@@ -555,7 +555,7 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
 .carte-particuliers h2 { font-size: 26px; }
 .carte-particuliers__sous { font-size: 14.5px; color: var(--vert-pale); margin: 6px 0 18px; }
 .carte-particuliers__prix { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 0; }
-.carte-particuliers__prix strong { font-family: var(--titres); font-weight: 700; font-size: 52px; color: var(--jaune); line-height: 1; }
+.carte-particuliers__prix strong { font-family: var(--titres); font-weight: 700; font-size: 34px; color: var(--jaune); line-height: 1; }
 .carte-particuliers__prix span { font-size: 15px; color: var(--vert-clair); }
 .carte-particuliers__note { font-size: 14px; color: var(--vert-pale); margin: 14px 0 0; line-height: 1.5; }
 .carte-particuliers a { color: #ffd84d; font-weight: 700; overflow-wrap: anywhere; }
