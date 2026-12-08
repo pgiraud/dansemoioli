@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<section class="bandeau">
+<section class="bandeau{% if page.titre_discret %} bandeau--discret{% endif %}">
   <div class="bandeau__blob" data-parallax="0.14" aria-hidden="true"></div>
   <svg class="bandeau__courbe" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M-40,180 C300,60 560,240 900,140 C1160,60 1320,200 1520,120" fill="none" stroke="rgba(246,194,28,.4)" stroke-width="2" stroke-dasharray="4 10"/></svg>
   <div class="conteneur bandeau__contenu">

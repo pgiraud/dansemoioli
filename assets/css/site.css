@@ -896,6 +896,9 @@ html { scroll-padding-top: 90px; }
 .carte-particuliers--blanc a { color: var(--vert); }
 
 .entete-section__chapeau { font-size: 17px; color: var(--texte-doux); margin: 12px 0 0; line-height: 1.5; }
+.bandeau--discret { padding: 44px 26px 84px; }
+.bandeau--discret h1 { font-family: var(--titres); font-weight: 600; font-size: 20px; letter-spacing: .04em; color: #ffd84d; margin: 0; }
+@media (max-width: 820px) { .bandeau--discret { padding: 34px 20px 76px; } }
 /* ---------- Animations réduites ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
