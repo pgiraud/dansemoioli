@@ -122,7 +122,7 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
 }
 
 /* ---------- À la une / carrousel ---------- */
-.une { background: var(--jaune); padding: 52px 26px 34px; }
+.une { background: var(--jaune); padding: 34px 26px 34px; }
 .une__titre { font-size: clamp(28px, 3.4vw, 42px); color: var(--vert); margin: 0 auto 22px; max-width: 1160px; }
 .carrousel {
   position: relative; max-width: 1160px; margin: 0 auto; border-radius: calc(34px * var(--rf)); overflow: hidden;
@@ -318,7 +318,7 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
   body.a-defile .entete__logo { --l: 58px; }
   .section { padding: 64px 20px; }
   .section--sans-haut { padding-top: 0; }
-  .une { padding: 36px 16px 26px; }
+  .une { padding: 20px 16px 22px; }
   .carrousel__slide { grid-template-columns: 1fr; grid-template-rows: 200px auto; min-height: 0; }
   .carrousel__slide.carrousel__slide--animation { display: block; }
   .carrousel__fleche { display: none; }
