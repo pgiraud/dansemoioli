@@ -35,3 +35,11 @@ Copier `stages/sabado-latino.html`, changer les informations en tête du fichier
 
 ## Voir le site en local
     jekyll serve
+
+ou avec docker
+
+    docker run --rm -it \
+      -p 4000:4000 \
+      -v "$PWD:/srv/jekyll" \
+      jekyll/jekyll \
+      jekyll serve --host 0.0.0.0
