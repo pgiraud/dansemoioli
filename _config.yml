@@ -26,6 +26,7 @@ markdown: kramdown
 # Génère automatiquement /sitemap.xml pour Google
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from   # redirige les anciennes adresses (voir « redirect_from » en tête des pages)
 
 exclude:
   - README.md
