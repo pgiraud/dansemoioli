@@ -4,9 +4,9 @@
 #  - une affiche animée seule (sans texte ni bouton) : video + affiche (image fixe) + alt (texte lu par Google et les malvoyants)
 #    + lien (facultatif) : page ouverte quand on clique sur l'affiche
 #  - une actualité avec texte : etiquette, titre, texte, bouton, lien, image
-- video: /images/une/nouveaux-cours-debutants.mp4
-  affiche: /images/une/nouveaux-cours-debutants.jpg
-  alt: "Nouveaux cours débutants à partir du vendredi 22 janvier : rock'n'roll le vendredi à 19h, salsa / bachata et West Coast Swing le vendredi à 20h. Tarif spécial : 210 € par personne, de février à juin inclus."
+- video: /images/une/debutants-janvier-2027.mp4
+  affiche: /images/une/debutants-janvier-2027.jpg
+  alt: "Nouveaux cours débutants à partir du 22 janvier : rock'n'roll le vendredi à 19h, salsa / bachata et West Coast Swing le vendredi à 20h. Tarif spécial : 210 € par personne, de février à juin inclus. Inscriptions sur dansemoioli.com, page de la danse concernée."
 # Sabado Latino : retiré du carrousel pour le moment (enlever les # pour le remettre)
 # - video: /images/une/sabado-latino-2027.mp4
 #   affiche: /images/une/sabado-latino-2027.jpg
