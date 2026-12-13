@@ -1,41 +1,127 @@
-# Agenda des soirées (de 21h à minuit).
-# date : AAAA-MM-JJ · salles : Compay, Elvis, Pugliese ou « toutes » pour un événement qui occupe tout l'école.
-# Les dates passées disparaissent automatiquement de la page.
-- date: 2026-09-18
-  soirees: [{salle: Compay, theme: West Coast Swing}, {salle: Elvis, theme: Rock'n'roll}]
-- date: 2026-09-25
-  soirees: [{salle: Compay, theme: Rock & toutes danses}, {salle: Elvis, theme: Salsa · Bachata · Kizomba}]
-- date: 2026-09-26
-  soirees: [{salle: Pugliese, theme: Milonga}]
-- date: 2026-10-02
-  soirees: [{salle: Compay, theme: Salsa · Bachata · Kizomba}, {salle: Elvis, theme: Rock'n'swing}]
-- date: 2026-10-09
-  soirees: [{salle: Compay, theme: Rock & toutes danses}, {salle: Elvis, theme: West Coast Swing}]
-- date: 2026-10-16
-  soirees: [{salle: Compay, theme: Swing & rock}, {salle: Elvis, theme: Milonguita}]
-- date: 2026-10-23
-  evenement: "Halloween : West Coast Swing et Salsa · Bachata · Kizomba"
-- date: 2026-10-24
-  soirees: [{salle: Pugliese, theme: Milonga}]
-- date: 2026-11-06
-  soirees: [{salle: Compay, theme: Salsa · Bachata · Kizomba}, {salle: Elvis, theme: Milonguita}]
-- date: 2026-11-07
-  soirees: [{salle: Compay et Elvis, theme: West Coast Swing}]
-- date: 2026-11-13
-  soirees: [{salle: Compay, theme: Rock & toutes danses}, {salle: Elvis, theme: Salsa · Bachata · Kizomba}]
-- date: 2026-11-20
-  soirees: [{salle: Compay, theme: West Coast Swing}, {salle: Elvis, theme: Rock'n'roll}]
-- date: 2026-11-21
-  soirees: [{salle: Pugliese, theme: Milonga}]
-- date: 2026-11-27
-  soirees: [{salle: Compay, theme: Swing & rock}, {salle: Elvis, theme: West Coast Swing}]
-- date: 2026-11-28
-  evenement: "Stage intensif"
-- date: 2026-12-04
-  soirees: [{salle: Compay, theme: Salsa · Bachata · Kizomba}, {salle: Elvis, theme: Rock'n'swing}]
-- date: 2026-12-11
-  soirees: [{salle: Compay, theme: West Coast Swing}, {salle: Elvis, theme: Rock'n'roll}, {salle: Pugliese, theme: Bal débutant rock et salsa}]
-- date: 2026-12-12
-  soirees: [{salle: Pugliese, theme: Milonga}]
+# =====================================================================
+#  AGENDA DES SOIRÉES (de 21h à minuit)
+# =====================================================================
+#  Une date par bloc. Les dates passées disparaissent toutes seules de la page.
+#  - date : AAAA-MM-JJ
+#  - soirees : une ligne par salle → salle : Compay, Elvis, Pugliese, ou « Compay et Elvis »
+#  - evenement : soirée à thème ou stage qui occupe l'Annexe (bandeau vert).
+#    On peut ajouter « soirees » en plus (ex. une milonga au Studio 201 le même jour).
+#  Le PDF à télécharger est pdf/SE.pdf (le remplacer en gardant ce nom).
+# =====================================================================
+
 - date: 2026-12-18
   evenement: "Christmas Party : rock, toutes danses et Salsa · Bachata · Kizomba"
+
+# ---------- Janvier à juin 2027
+- date: 2027-01-08
+  soirees:
+    - { salle: "Compay", theme: "West Coast Swing" }
+    - { salle: "Elvis", theme: "Rock'n'roll" }
+- date: 2027-01-09
+  soirees:
+    - { salle: "Pugliese", theme: "Milon' Galette" }
+- date: 2027-01-15
+  soirees:
+    - { salle: "Compay", theme: "Swing & rock" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-01-22
+  soirees:
+    - { salle: "Compay", theme: "Rock & toutes danses" }
+    - { salle: "Elvis", theme: "Milonguita" }
+- date: 2027-01-23
+  soirees:
+    - { salle: "Compay et Elvis", theme: "West Coast Swing" }
+- date: 2027-01-29
+  soirees:
+    - { salle: "Compay", theme: "Salsa · Bachata · Kizomba" }
+    - { salle: "Elvis", theme: "Rock'n'swing" }
+- date: 2027-02-05
+  soirees:
+    - { salle: "Compay", theme: "West Coast Swing" }
+    - { salle: "Elvis", theme: "Rock'n'roll" }
+- date: 2027-02-06
+  evenement: "Stage Sabado Latino"
+- date: 2027-02-12
+  evenement: "Carnaval Party : rock, toutes danses et Salsa · Bachata · Kizomba"
+- date: 2027-02-13
+  soirees:
+    - { salle: "Compay et Elvis", theme: "West Coast Swing" }
+    - { salle: "Pugliese", theme: "Milonga de Invierno" }
+- date: 2027-02-19
+  soirees:
+    - { salle: "Compay", theme: "Swing & rock" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-03-05
+  soirees:
+    - { salle: "Compay", theme: "Salsa · Bachata · Kizomba" }
+    - { salle: "Elvis", theme: "Rock'n'swing" }
+- date: 2027-03-06
+  evenement: "Stage West Ur Day"
+  soirees:
+    - { salle: "Pugliese", theme: "Milonga de Primavera" }
+- date: 2027-03-12
+  soirees:
+    - { salle: "Compay", theme: "Rock'n'swing" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-03-19
+  soirees:
+    - { salle: "Compay", theme: "Rock & toutes danses" }
+    - { salle: "Elvis", theme: "Milonguita" }
+- date: 2027-03-26
+  soirees:
+    - { salle: "Compay", theme: "Swing & rock" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-04-02
+  soirees:
+    - { salle: "Compay", theme: "West Coast Swing" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-04-03
+  evenement: "Stage Swing Break"
+- date: 2027-04-09
+  soirees:
+    - { salle: "Compay", theme: "Salsa · Bachata · Kizomba" }
+    - { salle: "Elvis", theme: "Rock'n'swing" }
+- date: 2027-04-16
+  soirees:
+    - { salle: "Compay", theme: "Rock & toutes danses" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-04-17
+  soirees:
+    - { salle: "Compay et Elvis", theme: "West Coast Swing" }
+    - { salle: "Pugliese", theme: "Milonga de Pascua" }
+- date: 2027-04-30
+  soirees:
+    - { salle: "Compay", theme: "Swing & rock" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+    - { salle: "Pugliese", theme: "Bal débutant rock et salsa" }
+- date: 2027-05-14
+  soirees:
+    - { salle: "Compay", theme: "Rock & toutes danses" }
+    - { salle: "Elvis", theme: "Milonguita" }
+- date: 2027-05-21
+  soirees:
+    - { salle: "Compay", theme: "West Coast Swing" }
+    - { salle: "Elvis", theme: "Rock'n'roll" }
+- date: 2027-05-28
+  evenement: "Tropical Party : intégration salsa et rock"
+- date: 2027-05-29
+  soirees:
+    - { salle: "Pugliese", theme: "Milonga de Mayo" }
+- date: 2027-06-04
+  soirees:
+    - { salle: "Compay", theme: "Swing & rock" }
+    - { salle: "Elvis", theme: "Salsa · Bachata · Kizomba" }
+- date: 2027-06-05
+  soirees:
+    - { salle: "Compay et Elvis", theme: "West Coast Swing" }
+- date: 2027-06-11
+  evenement: "Tous en blanc : Salsa · Bachata · Kizomba et rock'n'roll"
+- date: 2027-06-12
+  soirees:
+    - { salle: "Pugliese", theme: "Milonga Colorida" }
+- date: 2027-06-18   # le PDF indique « VEN 19 JUIN », mais le vendredi est le 18
+  soirees:
+    - { salle: "Compay", theme: "West Coast Swing" }
+    - { salle: "Elvis", theme: "Rock'n'swing" }
+- date: 2027-06-25
+  evenement: "Soirée Convivialité : rock, toutes danses et Salsa · Bachata · Kizomba"

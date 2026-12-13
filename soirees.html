@@ -27,10 +27,11 @@ description: "Soirées dansantes à l'école Moioli : Vendredi Party tous les ve
         <div class="date-soiree__contenu">
           {% if s.evenement %}
           <p class="date-soiree__evenement">{{ s.evenement }}</p>
-          {% else %}
+          {% endif %}
+          {% if s.soirees %}
           <ul>
             {% for x in s.soirees %}
-            <li><span class="date-soiree__theme">{% if x.theme contains "Milong" %}<span class="pt pt--tango"></span>{% elsif x.theme contains "West" %}<span class="pt pt--wcs"></span>{% elsif x.theme contains "Salsa" %}<span class="pt pt--latino"></span>{% elsif x.theme contains "wing" %}<span class="pt pt--swing"></span>{% else %}<span class="pt pt--rock"></span>{% endif %}{{ x.theme }}</span> <span class="date-soiree__salle">Salle {{ x.salle }}</span></li>
+            <li><span class="date-soiree__theme">{% if x.theme contains "Milon" %}<span class="pt pt--tango"></span>{% elsif x.theme contains "West" %}<span class="pt pt--wcs"></span>{% elsif x.theme contains "Salsa" %}<span class="pt pt--latino"></span>{% elsif x.theme contains "wing" %}<span class="pt pt--swing"></span>{% else %}<span class="pt pt--rock"></span>{% endif %}{{ x.theme }}</span> <span class="date-soiree__salle">Salle {{ x.salle }}</span></li>
             {% endfor %}
           </ul>
           {% endif %}

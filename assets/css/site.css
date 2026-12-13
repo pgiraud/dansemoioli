@@ -528,6 +528,9 @@ body.a-defile .entete__logo { --l: 74px; height: calc(var(--l) * 224 / 290); }
 .date-soiree__salle { font-size: 13.5px; color: var(--gris-vert); white-space: nowrap; }
 .date-soiree__evenement { margin: 0; font-family: var(--titres); font-weight: 600; font-size: 19px; color: #fff; }
 .date-soiree--evenement { background: var(--vert); }
+.date-soiree--evenement ul { margin-top: 8px; }
+.date-soiree--evenement .date-soiree__theme { color: #fff; font-size: 16px; }
+.date-soiree--evenement .date-soiree__salle { color: rgba(255,255,255,.75); }
 .date-soiree--evenement .date-soiree__jour { background: var(--jaune); }
 .date-soiree--evenement .date-soiree__nomjour, .date-soiree--evenement .date-soiree__mois { color: var(--vert-fonce); }
 .date-soiree.est-prochaine { outline: 3px solid var(--jaune); outline-offset: 2px; }
