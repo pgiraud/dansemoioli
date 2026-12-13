@@ -101,10 +101,11 @@
   if (agenda) {
     var t = new Date();
     var auj = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
-    var premiere = null;
+    var premiere = null, nb = 0, max = parseInt(agenda.dataset.max || '0', 10);
     agenda.querySelectorAll('[data-date]').forEach(function (li) {
-      if (li.dataset.date < auj) { li.hidden = true; }
-      else if (!premiere) { premiere = li; li.classList.add('est-prochaine'); }
+      if (li.dataset.date < auj || (max && nb >= max)) { li.hidden = true; return; }
+      nb++;
+      if (!premiere) { premiere = li; li.classList.add('est-prochaine'); }
     });
     if (!premiere) { var vide = document.querySelector('.agenda__vide'); if (vide) vide.hidden = false; }
   }

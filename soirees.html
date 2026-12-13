@@ -15,7 +15,7 @@ description: "Soirées dansantes à l'école Moioli : Vendredi Party tous les ve
       <span class="surtitre">De 21h à minuit</span>
       <h2>L'agenda des soirées</h2>
     </header>
-    <ol class="agenda__liste" data-agenda>
+    <ol class="agenda__liste" data-agenda data-max="6"><!-- data-max = nombre de prochaines soirées affichées -->
       {% for s in site.data.soirees %}
       {% assign d = s.date | date: "%u" | minus: 1 %}{% assign m = s.date | date: "%-m" | minus: 1 %}
       <li class="date-soiree{% if s.evenement %} date-soiree--evenement{% endif %}" data-date="{{ s.date | date: '%Y-%m-%d' }}">
@@ -41,7 +41,7 @@ description: "Soirées dansantes à l'école Moioli : Vendredi Party tous les ve
     </ol>
     <p class="agenda__vide" hidden>Le prochain agenda des soirées arrive très bientôt. Suivez-nous sur <a href="{{ site.reseaux.facebook }}" target="_blank" rel="noopener">Facebook</a> ou <a href="{{ site.reseaux.instagram }}" target="_blank" rel="noopener">Instagram</a> pour ne rien manquer.</p>
     <div class="agenda__pied">
-      <a class="bouton bouton--vert" href="{{ '/pdf/SE.pdf' | relative_url }}" target="_blank" rel="noopener">Télécharger l'agenda (PDF)</a>
+      <a class="bouton bouton--vert" href="{{ '/pdf/SE.pdf' | relative_url }}" target="_blank" rel="noopener">Toutes les dates : télécharger l'agenda (PDF)</a>
     </div>
   </div>
 </section>

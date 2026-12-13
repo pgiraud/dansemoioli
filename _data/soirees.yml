@@ -6,6 +6,7 @@
 #  - soirees : une ligne par salle → salle : Compay, Elvis, Pugliese, ou « Compay et Elvis »
 #  - evenement : soirée à thème ou stage qui occupe l'Annexe (bandeau vert).
 #    On peut ajouter « soirees » en plus (ex. une milonga au Studio 201 le même jour).
+#  La page n'affiche que les 6 prochaines dates (réglage data-max dans soirees.html).
 #  Le PDF à télécharger est pdf/SE.pdf (le remplacer en gardant ce nom).
 # =====================================================================
 
@@ -119,7 +120,7 @@
 - date: 2027-06-12
   soirees:
     - { salle: "Pugliese", theme: "Milonga Colorida" }
-- date: 2027-06-18   # le PDF indique « VEN 19 JUIN », mais le vendredi est le 18
+- date: 2027-06-18
   soirees:
     - { salle: "Compay", theme: "West Coast Swing" }
     - { salle: "Elvis", theme: "Rock'n'swing" }
