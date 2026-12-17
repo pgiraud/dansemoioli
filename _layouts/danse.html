@@ -25,6 +25,7 @@ layout: default
       <h2>La danse</h2>
       {% for p in d.description %}<p>{{ p }}</p>{% endfor %}
       {{ content }}
+      {% if d.preinscription and d.inscription %}<p class="danse-corps__preinscription"><a class="bouton" href="{{ d.inscription }}" target="_blank" rel="noopener">{{ d.preinscription }}</a></p>{% endif %}
     </div>
 
     <div class="danse-corps__planning" data-reveal>

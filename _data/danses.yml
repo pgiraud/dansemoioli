@@ -17,6 +17,7 @@
 #    - garder exactement les mêmes espaces en début de ligne ;
 #    - ne jamais utiliser la touche Tab.
 #
+#  preinscription : texte d'un 2e bouton sous la description (même lien).
 #  inscription : lien du bouton jaune « S'inscrire au… ». Mettre un # devant
 #  la ligne (ou la supprimer) pour cacher le bouton.
 # =====================================================================
@@ -32,6 +33,7 @@
     - "Danse de l'après-guerre, avec une musique rythmée, entraînante et reconnaissable entre toutes, le rock est l'indémodable qui vous donnera plaisir à danser à deux."
   inscription_libelle: "S'inscrire au Rock"
   inscription: "https://forms.gle/o7Zr5uEn1CP91nf59"
+  preinscription: "Pré-inscription Débutant janvier 2027"   # bouton sous le texte (mettre un # devant pour le cacher)
   horaires:
     - { niveau: "Débutant janvier", jour: "Vendredi", heure: "19h", duree: "1h", salle: "Pugliese", debut: "À partir du 22 janvier" }
     - { niveau: "Débutant", jour: "Mercredi", heure: "19h30", duree: "1h", salle: "Elvis" }
@@ -56,6 +58,7 @@
   note: "Les cours sont composés d'environ 70 % de salsa et 30 % de bachata."
   inscription_libelle: "S'inscrire à la Salsa / Bachata"
   inscription: "https://forms.gle/uL4Xo3ynd57CGLM48"
+  preinscription: "Pré-inscription Débutant janvier 2027"   # bouton sous le texte (mettre un # devant pour le cacher)
   horaires:
     - { niveau: "Débutant janvier", jour: "Vendredi", heure: "20h", duree: "1h", salle: "Pugliese", debut: "À partir du 22 janvier" }
     - { niveau: "Débutant", jour: "Lundi", heure: "20h30", duree: "1h", salle: "Pugliese" }
@@ -109,6 +112,7 @@
     - "Très tendance aujourd'hui, elle laisse une grande part à l'improvisation et se pratique sur un vaste éventail de styles musicaux : pop, funk, dance, country, jazz, blues, RnB, hip-hop…"
   inscription_libelle: "S'inscrire au West Coast Swing"
   inscription: "https://forms.gle/xmHhYGYV2ivZLz3R8"
+  preinscription: "Pré-inscription Débutant janvier 2027"   # bouton sous le texte (mettre un # devant pour le cacher)
   horaires:
     - { niveau: "Débutant janvier", jour: "Vendredi", heure: "20h", duree: "1h", salle: "Elvis", debut: "À partir du 22 janvier" }
     - { niveau: "Débutant", jour: "Lundi", heure: "18h30", duree: "1h", salle: "Pugliese" }
