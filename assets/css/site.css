@@ -814,3 +814,7 @@ html { scroll-padding-top: 90px; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
 .danse-corps__preinscription { margin-top: 26px; }
+.une__liens { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 22px; text-align: center; }
+.une__liens-titre { margin: 0; font-family: var(--titres); font-weight: 700; font-size: 20px; color: var(--vert-fonce); }
+.une__liens-boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+@media (max-width: 520px) { .une__liens-boutons .bouton { flex: 1 1 100%; justify-content: center; } }

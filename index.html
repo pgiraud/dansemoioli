@@ -43,6 +43,15 @@ redirect_from:
       <button class="carrousel__fleche carrousel__fleche--suiv" type="button" aria-label="Actualité suivante">›</button>
       <div class="carrousel__points"></div>
     </div>
+    {% assign titre_pi = "" %}{% for d in site.data.danses %}{% if d.preinscription and d.inscription %}{% assign titre_pi = d.preinscription %}{% endif %}{% endfor %}
+    {% if titre_pi != "" %}
+    <div class="une__liens" data-reveal>
+      <p class="une__liens-titre">{{ titre_pi }}</p>
+      <div class="une__liens-boutons">
+        {% for d in site.data.danses %}{% if d.preinscription and d.inscription %}<a class="bouton bouton--vert" href="{{ d.inscription }}" target="_blank" rel="noopener">{{ d.nom }}</a>{% endif %}{% endfor %}
+      </div>
+    </div>
+    {% endif %}
   </div>
 </section>
 
